@@ -1,5 +1,10 @@
 # Changelog
 
+## Q Alan v0.2.1 — 2026-12-04
+
+- Published the Q Alan prompt used in the November 250-case synthetic benchmark. Questions are brief, with one check per question and a maximum of three.
+- Step 3 and the worked examples distinguish reported findings from expected signs. The final plan gives a time for each planned review or referral.
+
 ## Obsolete record lookup removed — 2026-10-25
 
 - Removed the unused record-lookup call and its fetched name, role, experience and location dependencies. Canned replies and the two affected teaching examples no longer contain personalisation placeholders.

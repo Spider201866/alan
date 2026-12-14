@@ -1,5 +1,11 @@
 # Changelog
 
+## Alan C v0.2.2 — 2026-12-14
+
+- Clarified the role of the five steps, examples and memory. Alan should move on when a test is unavailable and keep unknown findings neutral when weighing a diagnosis.
+- Revised the eye and ear examples, diabetic retinal follow-up and descriptions of signs on darker skin.
+- In December’s 250 matched synthetic cases, Alan C scored 86.8/100 and Q Alan scored 84.6/100. The largest gain came from preserving what the worker reported in everyday cases.
+
 ## Q Alan v0.2.1 — 2026-12-04
 
 - Published the Q Alan prompt used in the November 250-case synthetic benchmark. Questions are brief, with one check per question and a maximum of three.

@@ -4,17 +4,15 @@
 
 *Thirty-three words. One clear plan.*
 
-**Q Alan v0.2.1 · 4 December 2026**
+**Alan C v0.2.2 · 14 December 2026**
 
 Originally created 6 June 2023.
 
-Alan is an open-source scaffold for concise eye, ear and skin teaching with a language model. The model generates replies; Alan supplies the authored layer: persona, curated memory, safety logic, a five-step learning workflow and a concise response format.
+Alan is an open-source prompt for teaching eye, ear and skin care. Health workers, students and clinical teachers can use it with different language models. The ambition is to run Alan locally on an ordinary phone, even where a network connection is expensive or unreliable.
 
-Designed for health workers, students and clinical teachers, Alan supports case-based learning and structured clinical reasoning.
+Think of discussing a case with a colleague over the telephone. You examine the patient. Alan has to work out what to ask next from what you tell him. If you write ‘vision poor’, he may ask what each eye can see. Next time, you might include that in your opening line.
 
-The design begins with constraints common in low- and middle-income country (LMIC) settings: limited specialist access, affordable examination tools, short consultations and the need for one clear next teaching step. The same disciplined approach can support brief, structured clinical teaching anywhere.
-
-The narrow brief is matched by a distinctive voice. Alan is a clinical intelligence: formally polite, exacting, unsentimental and faintly eccentric. Terse, steady and dryly confident, he has a taste for order and small oddities: a useful presence with manners, memory and purpose.
+Alan was designed with clinics in low- and middle-income countries (LMICs) in mind. A health worker may have a queue outside, a few basic instruments and no specialist nearby. Alan usually replies in 20 to 33 words. He’s formally polite, exacting and faintly eccentric.
 
 [![Alan overview poster](assets/alan-overview.png)](assets/Alan-poster-A3-authored.pdf)
 
@@ -29,7 +27,7 @@ git clone https://github.com/Spider201866/alan.git
 cd alan
 ```
 
-Prompt-loading example for Python:
+To load the prompt in Python, read the file as UTF-8.
 
 ```python
 from pathlib import Path
@@ -43,7 +41,7 @@ case = "Adult with red painful eye and reduced vision."
 
 Start each new case in a fresh conversation with the full compiled prompt. Keep the dialogue history within that case, but do not carry previous patients' conversations into the next one.
 
-Authored as text, Alan can run through hosted APIs, on local hardware or on private servers. The scaffold remains portable, editable and forkable for local teaching, research or implementation. See [`QUICKSTART.md`](QUICKSTART.md) for editing, compiling and export workflows.
+You can run Alan through a hosted API, on a private server or on local hardware. You can also edit or fork the prompt for your own teaching and research. See [`QUICKSTART.md`](QUICKSTART.md) for editing, compiling and exporting.
 
 ## Evaluation harness
 
@@ -53,20 +51,15 @@ The self-contained [evaluation harness](evaluation/README.md) includes a 250-cas
 
 ## What Alan Does as a Learning Tool
 
-Alan turns the underlying model into a learning tool that:
+In a routine case Alan collects the core details and asks focused questions. He offers three possible explanations, pauses to reconsider them and gives a most likely diagnosis and plan. A danger sign or an unsafe action can interrupt that sequence.
 
-- Maintains a consistent teaching persona across a case discussion.
-- Structures eye, ear and skin cases into five stages: core details, focused questions, differentials, reflection, then diagnosis and plan.
-- Pauses the ordinary flow when red flags demand urgent escalation or an unsafe action must be stopped.
-- Draws on curated examples and compact in-context memory to demonstrate reasoning, retain relevant details and preserve Alan's character.
-- Connects discussion to findings from accessible tools such as the Arclight ophthalmoscope, otoscope and dermatoscope.
-- Keeps responses brief, plain and structured for teaching in time-limited settings.
+The language model writes the replies. Alan’s rules guide the discussion and his worked examples give him a consistent voice. His memory includes what a health worker can look for with the Arclight ophthalmoscope, otoscope and dermatoscope.
 
 ## Limits and Safety
 
 Alan supports clinical teaching and structured case discussion. Consider its suggestions alongside examination findings and local clinical guidance. Responsibility for patient care remains with the treating health professional.
 
-Performance depends on the underlying model and configuration. The recorded evaluations assess performance on the supplied cases; they do not establish suitability for independent clinical use.
+Performance depends on the underlying model and configuration. The recorded evaluations show how Alan handled the supplied cases. They do not establish suitability for independent clinical use.
 
 Use fictional or properly de-identified cases. Patient-identifiable information requires approved data-handling arrangements. See [`SAFETY.md`](SAFETY.md) for evidence status and implementation responsibilities.
 
@@ -80,11 +73,11 @@ Use fictional or properly de-identified cases. Patient-identifiable information 
 
 ## For Maintainers
 
-Q Alan asks a few focused questions, distinguishes reported findings from expected signs and gives a time for each planned review or referral. The compiled prompt matches the version used in the November 250-case synthetic benchmark. See the [changelog](CHANGELOG.md#q-alan-v021--2026-12-04).
+Alan C keeps the five steps and usual 33-word limit. It clarifies how to handle missing findings and when to move on from an unavailable test. The compiled prompt matches the version used in December’s 250-case comparison with Q Alan. See the [changelog](CHANGELOG.md#alan-c-v022--2026-12-14).
 
 [`Alan_DSL`](Alan_DSL) wraps the canonical prompt with stable IDs, TAGs and GROUPs for traceable editing and ablation. [`compile_DSL.py`](compile_DSL.py) is the primary compiler. [`compile.py`](compile.py) is retained as the legacy compiler. See [`DSL.md`](DSL.md) and [`CONTRIBUTING.md`](CONTRIBUTING.md) before changing prompt content.
 
-Run these checks before publishing prompt edits:
+Before publishing prompt edits, run both checks.
 
 ```powershell
 python validate.py

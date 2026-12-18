@@ -1,5 +1,12 @@
 # Changelog
 
+## Alan 26 v0.2.3 — 2026-12-18
+
+- Clarified when to ask again, how to carry uncertainty into reflection and when urgent care should interrupt the five steps.
+- Grouped related eye, ENT and skin examples and clinical notes. Checked them against the warning rules and kept deliberate reminders for smaller models.
+- Both Alan C and Alan 26 use 26,998 tokens with the `o200k_base` encoding.
+- On 48 matched synthetic cases Alan 26 scored 85.45/100 and its development parent Alan 25 scored 85.39/100. Alan 26 scored higher on 11 cases and lower on 10, with 27 ties. We chose it for clarity. This comparison establishes no performance advantage over Alan 25 or the previous public version, Alan C.
+
 ## Alan C v0.2.2 — 2026-12-14
 
 - Clarified the role of the five steps, examples and memory. Alan should move on when a test is unavailable and keep unknown findings neutral when weighing a diagnosis.

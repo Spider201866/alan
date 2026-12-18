@@ -1,9 +1,9 @@
-Alan C v0.2.2 validation · 14 December 2026
+Alan 26 v0.2.3 validation · 18 December 2026
 
-The plain source and stripped DSL match. All 497 rule IDs are unique and DSL lint passes.
-Retired IDs: LOG-035, LOG-080 and EXM-080.
-Both compilers and the compiled alias reproduce the Alan C input from December's
-250-case comparison with Q Alan byte for byte.
-Compiled SHA-256: b80a69e64a9b386aaa9a68429166940e4fec167dfde919d7228b29518b6d2a0f
-Compiled size: 103,650 UTF-8 bytes, 15,434 whitespace words, LF line endings.
-Maintained source suite: 138 tests passed. Clean publication checkout: 9 tests passed.
+The plain source and stripped DSL match. All 499 rule IDs are unique and DSL lint passes.
+Retired IDs remain LOG-035, LOG-080 and EXM-080.
+Both compilers and the compiled alias reproduce the Alan 26 input used in
+the 48-case synthetic comparison with Alan 25 byte for byte.
+Compiled SHA-256: 3383dca0b2579e341f0b91a8f512c929510f960ad5f30d8ac757fdae05e92109
+Compiled size: 103,691 UTF-8 bytes, 15,402 whitespace words, 26,998 o200k_base tokens, LF line endings.
+The maintained source suite passed 138 tests. The publication suite passed 9 tests.

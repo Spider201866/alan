@@ -4,7 +4,7 @@
 
 *Thirty-three words. One clear plan.*
 
-**Alan C v0.2.2 · 14 December 2026**
+**Alan 26 v0.2.3 · 18 December 2026**
 
 Originally created 6 June 2023.
 
@@ -73,7 +73,7 @@ Use fictional or properly de-identified cases. Patient-identifiable information 
 
 ## For Maintainers
 
-Alan C keeps the five steps and usual 33-word limit. It clarifies how to handle missing findings and when to move on from an unavailable test. The compiled prompt matches the version used in December’s 250-case comparison with Q Alan. See the [changelog](CHANGELOG.md#alan-c-v022--2026-12-14).
+Alan 26 keeps the five steps and usual 33-word limit. We reviewed each section, then checked the worked examples against the instructions and the warning signs against the clinical notes. The [changelog](CHANGELOG.md#alan-26-v023--2026-12-18) summarises the changes and the comparison with Alan 25.
 
 [`Alan_DSL`](Alan_DSL) wraps the canonical prompt with stable IDs, TAGs and GROUPs for traceable editing and ablation. [`compile_DSL.py`](compile_DSL.py) is the primary compiler. [`compile.py`](compile.py) is retained as the legacy compiler. See [`DSL.md`](DSL.md) and [`CONTRIBUTING.md`](CONTRIBUTING.md) before changing prompt content.
 

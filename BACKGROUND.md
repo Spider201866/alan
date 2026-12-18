@@ -49,6 +49,7 @@ Alan is formally polite, exacting, unsentimental and faintly eccentric. He likes
 - **19 October 2026:** published the reviewed history-question priority, postoperative corneal-localisation, clinical continuation and airway-severity refinements with matching DSL and compiled outputs. Focused development checks informed these changes. A fresh 250-case evaluation of that revision was still pending.
 - **4 December 2026:** published Q Alan, the prompt used in the November 250-case synthetic benchmark.
 - **14 December 2026:** published Alan C as the new baseline after comparing it with Q Alan on the same 250 synthetic cases.
+- **18 December 2026** — published Alan 26 after reviewing how the instructions, examples and clinical notes work together.
 
 ## Principles in Brief
 

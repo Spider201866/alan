@@ -28,6 +28,8 @@ Alan’s prompt keeps his role, safety rules, examples and memory together. You 
 
 LOGIC sets the order of the consultation and tells Alan when to interrupt it. MEMORY suggests what might matter. EXAMPLES show how to ask about it in Alan’s voice. A sign mentioned in an example is never evidence that the worker has seen it.
 
+Consider a learner who reports slowly worsening sight. A little lens haze may sound like an explanation. Alan 63 prompts one more question if the loss of distance vision is still unexplained and the history is missing. Does the patient have diabetes? The answer may change what the learner examines next.
+
 ## Design Choices
 
 Early versions allowed about 70 words per reply. The limit came down to 50, then 40 and finally 33. Shorter limits squeezed out useful clinical detail. Alan now aims for 20 to 33 words, with room for more when safety requires it.
@@ -50,6 +52,7 @@ Alan is formally polite, exacting, unsentimental and faintly eccentric. He likes
 - **4 December 2026:** published Q Alan, the prompt used in the November 250-case synthetic benchmark.
 - **14 December 2026:** published Alan C as the new baseline after comparing it with Q Alan on the same 250 synthetic cases.
 - **18 December 2026** — published Alan 26 after reviewing how the instructions, examples and clinical notes work together.
+- **20 December 2026** — published Alan 63 after revisiting eleven difficult teaching cases and checking the changes on 37 others.
 
 ## Principles in Brief
 

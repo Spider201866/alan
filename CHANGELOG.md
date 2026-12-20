@@ -1,5 +1,12 @@
 # Changelog
 
+## Alan 63 v0.2.4 — 2026-12-20
+
+- Revised the questions, examples and clinical notes for eleven recurring problems, including gradual sight loss, infection after eye injury and noma. Emergency replies now call for local help without assuming a particular service is available.
+- Alan 63 uses 26,995 tokens with the `o200k_base` encoding, three fewer than Alan 26.
+- In a blind comparison, each version handled the same 48 selected synthetic cases once. The simulated health worker answered the questions each version asked. Alan 63 scored 86.7/100 and Alan 26 scored 80.7/100. Alan 63 scored higher on 23 cases and lower on 12, with 13 ties.
+- Most of the gain came on the eleven cases used to develop the changes (92.3 versus 76.8). On the other 37 cases the scores were 85.1 versus 81.9. That smaller gap could reflect variation between attempts. The case mix differs from the earlier comparisons.
+
 ## Alan 26 v0.2.3 — 2026-12-18
 
 - Clarified when to ask again, how to carry uncertainty into reflection and when urgent care should interrupt the five steps.

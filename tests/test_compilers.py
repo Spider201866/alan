@@ -29,13 +29,17 @@ class CompilerTests(unittest.TestCase):
 
     def test_marker_repetition_is_limited_to_a_new_episode_state(self) -> None:
         repo_root = Path(__file__).resolve().parents[1]
-        prompt = (repo_root / "alan_sm.md").read_text(encoding="utf-8")
-        self.assertIn("use the highest-risk marker once per episode; never stack", prompt)
-        self.assertIn(
-            "Repeat only after refusal/downplay or escalation to a higher tier",
-            prompt,
+        rule = (
+            "- Highest-risk marker once per episode; never stack. "
+            "Repeat only after refusal/downplay or higher-tier escalation. "
+            "Require a stated/seen cue"
         )
-        self.assertNotIn("repeat for refusal, downplay or new/worsening danger", prompt)
+        for filename in ("alan_sm.md", "alan_compiled.txt", "Alan_DSL"):
+            with self.subTest(filename=filename):
+                prompt = (repo_root / filename).read_text(encoding="utf-8")
+                prefix = "{AGT-215, STYLE, RED} " if filename == "Alan_DSL" else ""
+                self.assertIn(prefix + rule, prompt)
+                self.assertNotIn("repeat for refusal, downplay or new/worsening danger", prompt)
 
     def test_strip_inline_comment_drops_comments_and_preserves_urls(self) -> None:
         self.assertIsNone(strip_inline_comment("// full line comment"))

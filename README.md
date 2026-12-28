@@ -55,9 +55,17 @@ Alan is the agent. **Core** sets his ground rules, including how to respond to a
 
 [![Inside Alan 81. From the centre out, Core 6%, Role 4%, Logic 6%, Examples 44%, Memory 36% and Security 4%. The five consultation steps appear below.](assets/inside-alan-81.png)](assets/inside-alan-81.pdf)
 
-[Print the A4 diagram](assets/inside-alan-81.pdf) · [Edit the drawing in Inkscape](assets/inside-alan-81.svg) · [Read Alan’s history](BACKGROUND.md#timeline)
+[Print the A4 diagram](assets/inside-alan-81.pdf) · [Edit the drawing in Inkscape](assets/inside-alan-81.svg)
 
 The area of each ring shows how much of the compiled text it occupies. Worked examples and clinical memory together account for about four fifths. The five steps below the rings show the order of a routine consultation. A danger sign can interrupt that sequence.
+
+## Alan Evolution
+
+In a 4K context window, Alan’s early 2.8K prompt left about 1.2K tokens for files, questions and replies. The chart traces how Alan grew from the first ChatGPT experiments in 2022 to Alan 81, alongside the models and context windows available at the time.
+
+[![Alan Evolution. The timeline follows Arclight AI, the introduction of reflection and skin care, the 33-word limit and the development of Alan Lab through to Alan 81.](assets/alan-evolution.png)](assets/alan-evolution.pdf)
+
+[Print the A4 chart](assets/alan-evolution.pdf) · [Edit the chart in Inkscape](assets/alan-evolution.svg) · [Read Alan’s history](BACKGROUND.md#timeline)
 
 ## What Alan Does as a Learning Tool
 

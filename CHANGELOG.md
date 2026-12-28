@@ -1,5 +1,24 @@
 # Changelog
 
+## Alan 81 v0.2.5 — 2026-12-28
+
+- Since Alan 63, we have revised how Alan addresses the health worker, keeps track of reported findings and handles an unanswered question. An example can suggest what to ask. It cannot supply a missing finding.
+- The five steps remain. Step 4 asks one question to distinguish the possible diagnoses. Step 5 calls for treatment and symptom relief, with a review or referral time separate from advice about worsening symptoms.
+- We clarified what to say in an emergency handover and revised 6 examples and 29 memory entries across eye, ear and skin care. The prompt uses 26,888 tokens with the `o200k_base` encoding, 107 fewer than Alan 63.
+
+### What the comparisons showed
+
+Each blind comparison used 20 selected synthetic cases. We averaged repeated attempts within each case, then gave all 20 cases equal weight. The two selections differed.
+
+| Comparison | Mean score out of 100 | Alan 81 won | Lost | Tied |
+|---|---|---:|---:|---:|
+| Alan 81 against Alan 80 | 96.08 vs 92.51 | 9 | 3 | 8 |
+| Alan 81 against Alan 82 | 96.20 vs 96.08 | 9 | 5 | 6 |
+
+We repeated two cases twice per version in the first comparison and one case twice per version in the second. Alan 80 and Alan 81 each identified diabetic maculopathy only once in three attempts at the same case. In the second comparison, Alan 81 reached the seven-reply evaluation limit before giving a final diagnosis in one case. He gave the correct final diagnosis on both repeats.
+
+Alan 81 led Alan 80 on the first selection. Alan 81 and 82 were close on the second. These comparisons do not measure improvement over Alan 63 or performance across all 250 cases. The published evaluation package and earlier results are unchanged.
+
 ## Alan 63 v0.2.4 — 2026-12-20
 
 - Revised the questions, examples and clinical notes for eleven recurring problems, including gradual sight loss, infection after eye injury and noma. Emergency replies now call for local help without assuming a particular service is available.

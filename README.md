@@ -4,7 +4,7 @@
 
 *Thirty-three words. One clear plan.*
 
-**Alan 63 v0.2.4 · 20 December 2026**
+**Alan 81 v0.2.5 · 28 December 2026**
 
 Originally created 6 June 2023.
 
@@ -73,9 +73,9 @@ Use fictional or properly de-identified cases. Patient-identifiable information 
 
 ## For Maintainers
 
-**What changed in Alan 63?** If distance vision has gradually worsened and remains unexplained, Alan now has a reminder to ask about diabetes before the final reflection. In emergencies he asks for local help without assuming an ambulance or dispatcher is available. The five steps and usual 33-word limit remain.
+**What changed in Alan 81?** If a health worker writes "sore ear", Alan should ask about the patient. If the worker writes "my ear hurts", Alan can address them directly. The revised prompt also asks Alan to distinguish the remaining possibilities before giving a final plan that covers treatment, symptom relief and when to review.
 
-The [changelog](CHANGELOG.md#alan-63-v024--2026-12-20) reports the blind comparison with Alan 26 on 48 selected synthetic cases. The 250-case replay above belongs to the September release.
+The [changelog](CHANGELOG.md#alan-81-v025--2026-12-28) describes two blind comparisons on selected synthetic cases and where Alan still struggled. The 250-case replay above belongs to the September release.
 
 [`Alan_DSL`](Alan_DSL) wraps the canonical prompt with stable IDs, TAGs and GROUPs for traceable editing and ablation. [`compile_DSL.py`](compile_DSL.py) is the primary compiler. [`compile.py`](compile.py) is retained as the legacy compiler. See [`DSL.md`](DSL.md) and [`CONTRIBUTING.md`](CONTRIBUTING.md) before changing prompt content.
 

@@ -1,9 +1,10 @@
-Alan 63 v0.2.4 validation · 20 December 2026
+Alan 81 v0.2.5 validation · 28 December 2026
 
-The plain source and stripped DSL match. All 500 rule IDs are unique and DSL lint passes.
-AGT-268 adds local help to the RED group. Retired IDs remain LOG-035, LOG-080 and EXM-080.
-Both compilers and the compiled alias reproduce the Alan 63 input used in
-the 48-case synthetic comparison with Alan 26 byte for byte.
-Compiled SHA-256: 0049096bf8712ce543ded315f24813e06a291e9e189015ec41b394058bafd93e
-Compiled size: 103,761 UTF-8 bytes, 15,385 whitespace words, 26,995 o200k_base tokens, LF line endings.
-The maintained source suite passed 138 tests. The publication suite passed 9 tests.
+The plain source and stripped DSL match. All 500 rule IDs, tags and groups
+carry over from Alan 63. DSL lint passed. The RED exclusion check passed.
+Both compilers, the compiled alias and the paste export reproduce the
+Alan 81 prompt used in both 20-case synthetic comparisons byte for byte.
+Compiled SHA-256: 4220662459f7e0ef1a53ff3f7dd3b9c3cd93d4fbfafb2d7a6cdeaada876a0c34
+Compiled size: 103,578 UTF-8 bytes, 15,348 whitespace words, 26,888 o200k_base tokens, LF line endings.
+All 163 local tests, 9 publication tests and 4 Alan 81 regression tests passed.
+These checks cover the prompt and its build. See CHANGELOG.md for the limits of the comparisons.

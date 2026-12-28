@@ -77,9 +77,7 @@ Blue marks eyes, green ENT and violet skin. In each of these Memory sections, a 
 
 ## Alan Evolution
 
-In a 4K context window, Alan’s early 2.8K prompt left about 1.2K tokens for files, questions and replies. The chart traces how Alan grew from the first ChatGPT experiments in 2022 to Alan 81, alongside the models and context windows available at the time.
-
-[![Alan Evolution. The timeline follows Arclight AI, the introduction of reflection and skin care, the 33-word limit and the development of Alan Lab through to Alan 81.](assets/alan-evolution.png)](assets/alan-evolution.pdf)
+[![Alan Evolution. The timeline follows Arclight AI, the introduction of reflection and skin care, the 33-word limit and the development of Alan Lab through to Alan 81.](https://raw.githubusercontent.com/Spider201866/alan/7c3224d7a00eb79473dc4d509954ca120ace1053/assets/alan-evolution.png)](assets/alan-evolution.pdf)
 
 [Print A4 (PDF)](assets/alan-evolution.pdf) · [Edit SVG (Inkscape)](assets/alan-evolution.svg) · [Project history](BACKGROUND.md#timeline)
 

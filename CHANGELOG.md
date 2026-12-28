@@ -1,5 +1,11 @@
 # Changelog
 
+## Alan 81 on main — 2026-12-28
+
+- Renamed the opening heading from `# AGENT` to `# CORE`. Alan is the agent. Core sets his operating rules and Role describes his clinical work. This is the only change to the compiled text. The 500 rule IDs, tags and groups are unchanged.
+- Added [Inside the agent](assets/inside-alan-81.pdf), its [editable SVG](assets/inside-alan-81.svg) and an expanded [project history](BACKGROUND.md#timeline). The diagram uses the revised total of 26,887 tokens with `o200k_base`.
+- The [v0.2.5 tag](https://github.com/Spider201866/alan/tree/v0.2.5) preserves the 26,888-token text used in the comparisons below. No cases were run or rescored for the heading change.
+
 ## Alan 81 v0.2.5 — 2026-12-28
 
 - Since Alan 63, we have revised how Alan addresses the health worker, keeps track of reported findings and handles an unanswered question. An example can suggest what to ask. It cannot supply a missing finding.

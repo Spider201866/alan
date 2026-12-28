@@ -20,13 +20,19 @@ In March 2023 an experiment inspired by the Talkie Toaster from *Red Dwarf* sugg
 
 By May 2023, the habit of jokingly calling any AI "Alan" had settled into the project. The first eye and ear Alan ran on GPT-3.5, combining condensed Atoms material with clinical rules of thumb, a recognisable voice and strict output formatting.
 
+WJW also tried a simulation inside GPT-4. A simulated person spoke to Alan and a separate report assessed the exchange. The later evaluation harness makes those roles explicit by recording what the health worker says, how Alan replies and how a judge assesses the consultation.
+
 During 2023 and 2024 the prompt grew to include a differential diagnosis, a pause for reflection, worked dialogues and safety rules. Trying it repeatedly showed how much a small change in wording or the model’s temperature setting could alter a reply.
 
 ## Scaffold
 
 Alan’s prompt keeps his role, safety rules, examples and memory together. You can inspect the text, edit it and take it to another model. Each model still needs testing.
 
-LOGIC sets the order of the consultation and tells Alan when to interrupt it. MEMORY suggests what might matter. EXAMPLES show how to ask about it in Alan’s voice. A sign mentioned in an example is never evidence that the worker has seen it.
+The word *agent* refers to Alan as a whole. **Core** sets his identity, reply limits and emergency priorities. **Role** describes his work with a generalist health worker and the skills and instruments he can reasonably assume. **Logic** sets the order of the consultation. **Security** keeps Alan in character and redirects requests outside his remit.
+
+**Memory** suggests what might matter. **Examples** show how to ask about it in Alan’s voice. A sign mentioned in an example is never evidence that the worker has seen it.
+
+[Inside the agent](assets/inside-alan-81.pdf) revisits the concentric drawing from July 2024. Each area represents its share of the compiled text, measured with the `o200k_base` encoding. The inner sliced ring contains examples and the darker outer one contains memory. Blue marks eyes, green ENT and violet skin. Stripes identify the three sections devoted to LMIC and tropical conditions. General instructions and mixed dialogues stay under their own headings, so each token counts once.
 
 Consider a learner who reports slowly worsening sight. A little lens haze may sound like an explanation. Alan prompts one more question if the loss of distance vision is still unexplained and the history is missing. Does the patient have diabetes? The answer may change what the learner examines next.
 
@@ -42,8 +48,18 @@ Alan is formally polite, exacting, unsentimental and faintly eccentric. He likes
 
 ## Timeline
 
-- **6 June 2023:** first real working version of Alan, remembered in the project history as D-Day.
+The dates below record surviving examples and milestones. An idea may have been tried earlier.
+
+- **24 March 2023** — the Talkie Toaster experiment explored how to keep a character’s voice consistent across a conversation.
+- **30 May to 4 June 2023** — the AtomsGPT proposal and early Arclight AI work brought the clinical cards into a conversation with a health worker. The focus on clinics with limited resources was already explicit.
+- **6 June 2023** — the first working Alan, remembered as D-Day, set out six steps including a critical review.
+- **July to December 2023** — the consultation acquired a more explicit sequence. The earliest saved Flowise export dates from 8 August. By 30 October the material included nose and throat problems and care after cataract surgery. A December version used five steps.
+- **June and July 2024** — a four-step version and experiments with reflection explored when Alan should reconsider a diagnosis. A July drawing put the agent at the centre of concentric rings with Security around the edge.
+- **September and October 2024** — the ENT material expanded and dermatology joined eye and ear care.
+- **March 2025** — the design included separate child health and veterinary sections and a 33-word target for replies.
+- **March and April 2026** — the separate child health and veterinary sections were removed. Eye, ENT and skin questions about children and animals remained in scope.
 - **23 June 2026:** first public GitHub release.
+- **August and September 2026** — Alan Lab began comparing versions through simulated consultations. The [published replay](https://spider201866.github.io/alan/Alan-250.html) preserves the September 250-case run.
 - **13 October 2026:** reviewed prompt and matching DSL published after targeted development trials.
 - **14 October 2026:** compact question-priority and cue refinements published with matching DSL after a 12-case development check.
 - **16 October 2026:** compact corneal-localisation, supplied-fact and care-priority refinements published with matching DSL after focused development checks.
@@ -54,6 +70,13 @@ Alan is formally polite, exacting, unsentimental and faintly eccentric. He likes
 - **18 December 2026** — published Alan 26 after reviewing how the instructions, examples and clinical notes work together.
 - **20 December 2026** — published Alan 63 after revisiting eleven difficult teaching cases and checking the changes on 37 others.
 - **28 December 2026** — published Alan 81. The prompt distinguishes a worker describing a patient from someone asking about their own symptoms. It separates the last question that tests a diagnosis from the plan that follows.
+- **28 December 2026** — the [original Alan 81 release](https://github.com/Spider201866/alan/tree/v0.2.5) used `# AGENT`. The subsequent revision on `main` renamed this section `# CORE` to distinguish it from the whole agent and added the [illustrated guide](assets/inside-alan-81.pdf). The clinical instructions and five steps stayed the same.
+
+## Learning from past consultations
+
+In December 2026 we gave 50 common teaching cases three alternative opening lines each. Changing how someone describes a problem makes it possible to ask whether Alan recognises the same clinical picture. The wording itself needed review. Saying a symptom gets *worse* while cooking can imply it was already present. Saying it happens *when* cooking leaves that open.
+
+Alan Lab also uses saved consultations to study which questions Alan asks, when he reaches a conclusion and how often an identical opening leads to a different result. An improvement register records earlier attempts and the replies worth preserving. In the [Alan 81 comparisons](CHANGELOG.md#alan-81-v025--2026-12-28), repeats were averaged within each case so a difficult case still counted once.
 
 ## Principles in Brief
 

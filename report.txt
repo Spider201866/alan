@@ -1,10 +1,11 @@
-Alan 81 v0.2.5 validation · 28 December 2026
+Alan 81 · Core heading revision after v0.2.5 · 28 December 2026
 
-The plain source and stripped DSL match. All 500 rule IDs, tags and groups
-carry over from Alan 63. DSL lint passed. The RED exclusion check passed.
-Both compilers, the compiled alias and the paste export reproduce the
-Alan 81 prompt used in both 20-case synthetic comparisons byte for byte.
-Compiled SHA-256: 4220662459f7e0ef1a53ff3f7dd3b9c3cd93d4fbfafb2d7a6cdeaada876a0c34
-Compiled size: 103,578 UTF-8 bytes, 15,348 whitespace words, 26,888 o200k_base tokens, LF line endings.
-All 163 local tests, 9 publication tests and 4 Alan 81 regression tests passed.
-These checks cover the prompt and its build. See CHANGELOG.md for the limits of the comparisons.
+The compiled text differs from v0.2.5 only in its first line (# AGENT to # CORE).
+The plain source and stripped DSL match. All 500 IDs, tags and groups are unchanged.
+DSL lint and the RED exclusion check passed. Both compilers, the compiled alias
+and the paste export produced the same UTF-8 text with LF line endings.
+Compiled SHA-256: 57dd721f90e9a466372b8a15ed628e11f4c500be59394b732e8c8fbd3030fa89
+Compiled size: 103,577 UTF-8 bytes, 15,348 whitespace words, 26,887 o200k_base tokens.
+All 163 local tests and 9 publication tests passed. Four checks of the original
+Alan 81 candidate also passed. No new model evaluations were run.
+See CHANGELOG.md for the original comparisons and their limits.

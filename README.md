@@ -4,7 +4,7 @@
 
 *Thirty-three words. One clear plan.*
 
-**Alan 81 v0.2.5 · 28 December 2026**
+**Alan 81 · 28 December 2026**
 
 Originally created 6 June 2023.
 
@@ -49,9 +49,19 @@ The self-contained [evaluation harness](evaluation/README.md) includes a 250-cas
 
 [Watch the reviewed 250-case run](https://spider201866.github.io/alan/Alan-250.html) or [download the offline HTML replay](https://github.com/Spider201866/alan/releases/download/reviewed-run-ui-2026-10-03/Alan-250.html). Recorded on 7–8 September 2026, its viewer was refreshed on 3 October 2026. The recorded dialogues and reviewed assessments are unchanged.
 
+## Inside the agent
+
+Alan is the agent. **Core** sets his ground rules, including how to respond to an emergency. **Role** describes the job he does, the health worker he helps and the tools they have to hand.
+
+[![Inside Alan 81. From the centre out, Core 6%, Role 4%, Logic 6%, Examples 44%, Memory 36% and Security 4%. The five consultation steps appear below.](assets/inside-alan-81.png)](assets/inside-alan-81.pdf)
+
+[Print the A4 diagram](assets/inside-alan-81.pdf) · [Edit the drawing in Inkscape](assets/inside-alan-81.svg) · [Read Alan’s history](BACKGROUND.md#timeline)
+
+The area of each ring shows how much of the compiled text it occupies. Worked examples and clinical memory together account for about four fifths. The five steps below the rings show the order of a routine consultation. A danger sign can interrupt that sequence.
+
 ## What Alan Does as a Learning Tool
 
-In a routine case Alan collects the core details and asks focused questions. He offers three possible explanations, pauses to reconsider them and gives a most likely diagnosis and plan. A danger sign or an unsafe action can interrupt that sequence.
+In a routine case Alan collects the core details and asks focused questions. He offers three possible explanations, pauses to reconsider them and gives a most likely diagnosis and plan.
 
 The language model writes the replies. Alan’s rules guide the discussion and his worked examples give him a consistent voice. His memory includes what a health worker can look for with the Arclight ophthalmoscope, otoscope and dermatoscope.
 
@@ -75,7 +85,7 @@ Use fictional or properly de-identified cases. Patient-identifiable information 
 
 **What changed in Alan 81?** If a health worker writes "sore ear", Alan should ask about the patient. If the worker writes "my ear hurts", Alan can address them directly. The revised prompt also asks Alan to distinguish the remaining possibilities before giving a final plan that covers treatment, symptom relief and when to review.
 
-The [changelog](CHANGELOG.md#alan-81-v025--2026-12-28) describes two blind comparisons on selected synthetic cases and where Alan still struggled. The 250-case replay above belongs to the September release.
+The only change to the compiled text since [v0.2.5](https://github.com/Spider201866/alan/tree/v0.2.5) is the first heading, from `# AGENT` to `# CORE`. The [changelog](CHANGELOG.md#alan-81-v025--2026-12-28) describes two blind comparisons with the original wording and where Alan still struggled. The 250-case replay above belongs to the September release.
 
 [`Alan_DSL`](Alan_DSL) wraps the canonical prompt with stable IDs, TAGs and GROUPs for traceable editing and ablation. [`compile_DSL.py`](compile_DSL.py) is the primary compiler. [`compile.py`](compile.py) is retained as the legacy compiler. See [`DSL.md`](DSL.md) and [`CONTRIBUTING.md`](CONTRIBUTING.md) before changing prompt content.
 

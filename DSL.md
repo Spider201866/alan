@@ -70,7 +70,7 @@ Keep heading structure as used in the master prompt.
 
 Example skeleton:
 
-`# AGENT`  
+`# CORE`<br>
 `## ROLE`  
 `### Medical Approach`  
 `### Emotional Intelligence`  
@@ -175,7 +175,7 @@ Examples:
 
 Allowed section codes:
 
-- `AGT` for AGENT
+- `AGT` for CORE (formerly AGENT). The stable ID prefix and internal section key `AGENT` are unchanged. The `CORE` group selects only rules tagged with that group.
 - `ROL` for ROLE
 - `LOG` for LOGIC
 - `EXM` for EXAMPLES
@@ -217,7 +217,7 @@ Avoid adding new TAGs unless there is a clear repeated need.
 GROUP is the ablation switch field.
 
 Current GROUP set is 30 values, ordered to follow the v13 flow:
-AGENT/ROLE -> LOGIC -> EXAMPLES -> MEMORY -> SECURITY.
+CORE/ROLE -> LOGIC -> EXAMPLES -> MEMORY -> SECURITY.
 
 - **01** `CORE`
 - **02** `SCOPE`

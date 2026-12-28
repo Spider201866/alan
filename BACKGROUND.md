@@ -32,7 +32,7 @@ The word *agent* refers to Alan as a whole. **Core** sets his identity, reply li
 
 **Memory** suggests what might matter. **Examples** show how to ask about it in Alan’s voice. A sign mentioned in an example is never evidence that the worker has seen it.
 
-[Inside the agent](assets/inside-alan-81.pdf) revisits the concentric drawing from July 2024. Each area represents its share of the compiled text, measured with the `o200k_base` encoding. The inner sliced ring contains examples and the darker outer one contains memory. Blue marks eyes, green ENT and violet skin. Stripes identify the three sections devoted to LMIC and tropical conditions. General instructions and mixed dialogues stay under their own headings, so each token counts once.
+[Inside the agent](assets/inside-alan-81.pdf) revisits the concentric drawing from July 2024. Each area represents its share of the compiled text, measured with the `o200k_base` encoding. The darker inner ring contains examples and the lighter outer ring contains memory. The five numbered sectors of Logic run clockwise from the top. Their angles reflect the relative lengths of the five steps, with shared instructions counted in the ring as a whole. Blue marks eyes, green ENT and violet skin. Stripes identify the three sections devoted to LMIC and tropical conditions. General instructions and mixed dialogues stay under their own headings, so each token counts once.
 
 Consider a learner who reports slowly worsening sight. A little lens haze may sound like an explanation. Alan prompts one more question if the loss of distance vision is still unexplained and the history is missing. Does the patient have diabetes? The answer may change what the learner examines next.
 

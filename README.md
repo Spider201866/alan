@@ -63,13 +63,15 @@ Which question did Alan miss? Which reply should we keep? In [Alan Lab](lab/READ
 
 ## Inside the agent
 
-Alan is the agent. **Core** sets his ground rules, including how to respond to an emergency. **Role** describes the job he does, the health worker he helps and the tools they have to hand.
+**Examples and Memory account for about four fifths of Alan’s 26,887 tokens.** The darker ring shows how Alan phrases questions and advice. The lighter ring holds his clinical notes. Blue marks eyes, green ENT and violet skin. Stripes mark LMIC and tropical sections.
 
-[![Inside Alan 81. From the centre out, Core 6%, Role 4%, Logic 6%, Examples 44%, Memory 36% and Security 4%. The five consultation steps appear below.](assets/inside-alan-81.png)](assets/inside-alan-81.pdf)
+[![Inside Alan 81. From the centre out, Core 6%, Role 4%, Logic 6%, Examples 44%, Memory 36% and Security 4%. Five numbered sectors in the red Logic ring correspond to the consultation steps below.](assets/inside-alan-81.png)](assets/inside-alan-81.pdf)
 
 [Print the A4 diagram](assets/inside-alan-81.pdf) · [Edit the drawing in Inkscape](assets/inside-alan-81.svg)
 
-The area of each ring shows how much of the compiled text it occupies. Worked examples and clinical memory together account for about four fifths. The five steps below the rings show the order of a routine consultation. A danger sign can interrupt that sequence.
+At the centre, **Core** sets Alan’s ground rules and **Role** describes the health worker he helps and the tools they have to hand. The outer **Security** ring keeps him in character and within his remit.
+
+Read the red **Logic** ring clockwise from 1 at the top. Each sector shows the relative length of the instructions for that step. The numbered key below follows a routine consultation from the first questions to a diagnosis and plan. A danger sign can interrupt the sequence.
 
 ## Alan Evolution
 

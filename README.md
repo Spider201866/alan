@@ -65,7 +65,7 @@ Which question did Alan miss? Which reply should we keep? In [Alan Lab](lab/READ
 
 **Examples and Memory make up 80% of Alan 81’s prompt.** The diagram groups his 500 rules, examples and notes into three parts. Each area reflects its share of the 26,887 tokens in the compiled prompt. The grey surround represents the language model that uses the prompt to write each reply.
 
-[![Inside Alan 81. The Kernel occupies 14%, Logic 6% and crystallised intelligence 80%. The five numbered steps run clockwise from core details to diagnosis and plan.](assets/inside-alan-81.png)](assets/inside-alan-81.pdf)
+[![Inside Alan 81. The Kernel occupies 14%, Logic 6% and crystallised intelligence 80%. The five numbered steps run clockwise from core details to diagnosis and plan.](https://raw.githubusercontent.com/Spider201866/alan/374fbf725eb9f7e89d5aa43b86d4e00762c0c552/assets/inside-alan-81.png)](assets/inside-alan-81.pdf)
 
 [Print the A4 diagram](assets/inside-alan-81.pdf) · [Edit the drawing in Inkscape](assets/inside-alan-81.svg)
 

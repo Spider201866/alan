@@ -14,9 +14,9 @@ Think of discussing a case with a colleague over the telephone. You examine the 
 
 Alan was designed with clinics in low- and middle-income countries (LMICs) in mind. A health worker may have a queue outside, a few basic instruments and no specialist nearby. Alan usually replies in 20 to 33 words. He’s formally polite, exacting and faintly eccentric.
 
-[![Alan overview poster](assets/alan-overview.png)](assets/Alan-poster-A3-authored.pdf)
+[![Alan 81 poster. Five steps guide a consultation from the first details to a diagnosis and plan. The diagrams show how Alan works, how the evaluation harness tests him and how Alan Lab uses the results.](assets/alan-overview.png)](assets/Alan-poster-A3-authored.pdf)
 
-[View or download the A3 poster (PDF)](assets/Alan-poster-A3-authored.pdf).
+[View or print the A3 poster](assets/Alan-poster-A3-authored.pdf) · [Explore Alan’s evolution](#alan-evolution)
 
 ## Use Alan
 
@@ -48,6 +48,10 @@ You can run Alan through a hosted API, on a private server or on local hardware.
 The self-contained [evaluation harness](evaluation/README.md) includes a 250-case Excel bank, simulated health worker, separate judges, recorder and browser viewer. Follow its README to install it, run cases and export an offline HTML replay. The published frozen package is **v1.0.0**, with Alan **v0.2.0** from 8 September 2026. The September replay uses the prompt bundled with that release.
 
 [Watch the reviewed 250-case run](https://spider201866.github.io/alan/Alan-250.html) or [download the offline HTML replay](https://github.com/Spider201866/alan/releases/download/reviewed-run-ui-2026-10-03/Alan-250.html). Recorded on 7–8 September 2026, its viewer was refreshed on 3 October 2026. The recorded dialogues and reviewed assessments are unchanged.
+
+## Alan Lab
+
+Which question did Alan miss? Which reply should we keep? In [Alan Lab](BACKGROUND.md#learning-from-past-consultations) we use saved consultations to answer both questions. We compare small changes on the same cases, hide version names from the judge and check whether gains carry over to fresh cases.
 
 ## Inside the agent
 

@@ -48,6 +48,8 @@ Alan is formally polite, exacting, unsentimental and faintly eccentric. He likes
 
 ## Timeline
 
+The [A3 poster](assets/Alan-poster-A3-authored.pdf) summarises four years of development. Alan began with eye and ear care in 2023. Reflection and skin care followed in 2024, the 33-word target in 2025 and Alan Lab’s 250-case comparisons in 2026. The [Alan Evolution chart](assets/alan-evolution.pdf) puts these changes alongside the language models and context windows available at the time.
+
 The dates below record surviving examples and milestones. An idea may have been tried earlier.
 
 - **24 March 2023** — the Talkie Toaster experiment explored how to keep a character’s voice consistent across a conversation.
@@ -74,9 +76,18 @@ The dates below record surviving examples and milestones. An idea may have been 
 
 ## Learning from past consultations
 
+The [evaluation harness](evaluation/README.md) records the exchange between a simulated health worker and Alan, together with the judge’s assessment. In **Alan Lab** we go back to those exchanges. If Alan reaches the wrong conclusion, we look for the first question or finding that might have changed it. We also look for cases where he got it right and record what worked.
+
 In December 2026 we gave 50 common teaching cases three alternative opening lines each. Changing how someone describes a problem makes it possible to ask whether Alan recognises the same clinical picture. The wording itself needed review. Saying a symptom gets *worse* while cooking can imply it was already present. Saying it happens *when* cooking leaves that open.
 
-Alan Lab also uses saved consultations to study which questions Alan asks, when he reaches a conclusion and how often an identical opening leads to a different result. An improvement register records earlier attempts and the replies worth preserving. In the [Alan 81 comparisons](CHANGELOG.md#alan-81-v025--2026-12-28), repeats were averaged within each case so a difficult case still counted once.
+Alan Lab uses a four-stage cycle.
+
+1. **Propose.** Check the improvement register for earlier attempts. Identify the smallest useful edit and a good reply it might spoil.
+2. **Test.** Compare both versions on the same cases without telling the judge which is which. Include cases Alan already handles well.
+3. **Deploy.** Save a promising version in the lab alongside its predecessor and the evidence for the change. Publication is a separate decision.
+4. **Verify.** Check whether the gain holds on cases set aside from development. Record what helped, what failed and what to preserve.
+
+Even an identical opening can lead to different replies. In the [Alan 81 comparisons](CHANGELOG.md#alan-81-v025--2026-12-28), we averaged repeats within each case so a difficult case still counted once.
 
 ## Principles in Brief
 

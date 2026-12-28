@@ -70,7 +70,7 @@ The three sample consultations and the [full 250-case replay](https://spider2018
 
 <a name="alan-evolution"></a>
 
-[![Alan Evolution. The timeline follows Arclight AI, the introduction of reflection and skin care, the 33-word limit and the development of Alan Lab through to Alan 81.](https://raw.githubusercontent.com/Spider201866/alan/7c3224d7a00eb79473dc4d509954ca120ace1053/assets/alan-evolution.png)](assets/alan-evolution.pdf)
+[![Alan Evolution. The timeline follows Arclight AI, the introduction of reflection and skin care, the 33-word limit and the development of Alan Lab through to Alan 81.](https://raw.githubusercontent.com/Spider201866/alan/f83e1379e47b18385c1c26d6b03e6bd97541b7f4/assets/alan-evolution.png)](assets/alan-evolution.pdf)
 
 [Print A4 (PDF)](assets/alan-evolution.pdf) · [Edit SVG (Inkscape)](assets/alan-evolution.svg) · [Project history](BACKGROUND.md#timeline)
 

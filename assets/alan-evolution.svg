@@ -404,9 +404,9 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <path  d="M699.6276 503.0000 L1166.3222 503.0000" stroke="#00736E" fill="none" stroke-width="2.15" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
 <text class="" xml:space="preserve" x="945.975" y="523.000" text-anchor="middle" font-weight="650" font-size="16" font-family="Quicksand,sans-serif" fill="#00736E" letter-spacing="-0.12">Model iteration</text>
 </g>
-<g class="era" data-era="Flowise"><title>Flowise · first saved Alan export on 8 August 2023. Regular updates probably ended in late 2025.</title>
+<g class="era" data-era="LangChain"><title>LangChain via Flowise · first saved Alan export on 8 August 2023. Regular updates probably ended in late 2025.</title>
 <path  d="M372.4519 550.0000 L1087.1799 550.0000" stroke="#626970" fill="none" stroke-width="2.15" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text class="" xml:space="preserve" x="729.816" y="570.000" text-anchor="middle" font-weight="650" font-size="16" font-family="Quicksand,sans-serif" fill="#626970" letter-spacing="-0.12">Flowise</text>
+<text class="" xml:space="preserve" x="729.816" y="570.000" text-anchor="middle" font-weight="650" font-size="16" font-family="Quicksand,sans-serif" fill="#626970" letter-spacing="-0.12">LangChain</text>
 </g>
 <g id="cot-era"><title>Chain-of-thought iteration · April to August 2026</title>
 <path  d="M1166.3222 456.0000 L1278.9163 456.0000" stroke="#205CDB" fill="none" stroke-width="2.15" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>

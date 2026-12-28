@@ -14,7 +14,7 @@ We designed Alan for clinics in low- and middle-income countries, where a health
 
 Our longer-term goal is for health workers, students and clinical teachers to run the model on an ordinary phone without an internet connection.
 
-[![Alan 81 poster. Five steps guide a consultation from the first details to a diagnosis and plan. The diagrams show how Alan works, how the evaluation harness tests him and how Alan Lab uses the results.](assets/alan-overview.png)](assets/Alan-poster-A3-authored.pdf)
+[![Alan 81 poster showing the Arclight Mk 6, speculum and dermatoscope. It outlines the five steps of a consultation and how Alan Lab tests and improves the teaching agent.](https://raw.githubusercontent.com/Spider201866/alan/0fb983f3b8fd328dba438c3868182acb3b7b851e/assets/alan-overview.png)](assets/Alan-poster-A3-authored.pdf)
 
 [Print A3 (PDF)](assets/Alan-poster-A3-authored.pdf)
 

@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="297mm" height="210mm" viewBox="0 0 1600 1131.313131" role="img" aria-labelledby="title desc">
   <title id="title">Inside Alan 81 · The agent and the consultation</title>
-  <desc id="desc">Three parts guide Alan through a five-step consultation. The Kernel combines Core, Role and Security. The red rim represents Security. The orange-red Logic ring shows the five steps clockwise from the top. The darker Examples ring and lighter Memory ring make up crystallised intelligence. The white gap separates Alan from the underlying language model. The grey fade is outside the token scale. Areas reflect text length. Fine white dividers mark notes on tropical conditions and care in low-resource settings. Alan 81 contains 26,887 tokens across 500 rules, examples and notes.</desc>
+  <desc id="desc">Three components shape the clinical dialogue. The Kernel combines Core, Role and Security. The orange-red Logic ring shows the five steps clockwise from the top. The darker Examples ring and lighter Memory ring make up crystallised intelligence. The white gap separates Alan from the underlying language model. The grey fade is outside the token scale. Areas reflect text length. Fine white dividers mark notes on tropical conditions and care in low-resource settings. Alan 81 contains 26,887 tokens across 500 rules, examples and notes.</desc>
   <g id="page" inkscape:groupmode="layer" inkscape:label="Paper">
     <rect x="0" y="0" width="1600" height="1131.313131" fill="#ffffff" />
   </g>
@@ -11,7 +11,7 @@
     <text id="version-number" x="199" y="87" style="font-family:Quicksand,sans-serif;font-size:24px;font-weight:700;letter-spacing:-.4px;fill:#41596B">81</text>
     <path d="M261,37 L261,99" stroke="#C9D6DE" stroke-width="2" fill="none" />
     <text x="292" y="69" style="font-family:Quicksand,sans-serif;font-size:38px;font-weight:700;letter-spacing:-1px;text-anchor:start;fill:#142D43">Inside the agent</text>
-    <text x="293" y="104" style="font-family:Quicksand,sans-serif;font-size:23px;font-weight:500;letter-spacing:0px;text-anchor:start;fill:#41596B">Three components guide Alan’s clinical dialogue.</text>
+    <text x="293" y="104" style="font-family:Quicksand,sans-serif;font-size:23px;font-weight:500;letter-spacing:0px;text-anchor:start;fill:#41596B">Three components shape the clinical dialogue.</text>
     <text x="1544" y="69" style="font-family:Quicksand,sans-serif;font-size:36px;font-weight:700;letter-spacing:-0.7px;text-anchor:end;fill:#142D43">26,887 tokens</text>
     <text x="1544" y="104" style="font-family:Quicksand,sans-serif;font-size:20px;font-weight:550;letter-spacing:-0.2px;text-anchor:end;fill:#41596B">500 rules, examples and notes</text>
     <path d="M56,123 L1544,123" stroke="#C9D6DE" stroke-width="1.6" fill="none" />
@@ -119,13 +119,12 @@
     <text id="title-kernel" x="56" y="298" style="font-family:Quicksand,sans-serif;font-size:28px;font-weight:700;letter-spacing:-0.75px;text-anchor:start;fill:#142D43">Kernel</text>
     <text id="share-kernel" x="431" y="298" style="font-family:Quicksand,sans-serif;font-size:25px;font-weight:700;letter-spacing:-0.6px;text-anchor:end;fill:#41596B">14%</text>
     <text id="copy-kernel0" x="56" y="352" style="font-family:Quicksand,sans-serif;font-size:18.7px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#142D43">Defines Alan’s character, purpose</text>
-    <text id="copy-kernel1" x="56" y="378" style="font-family:Quicksand,sans-serif;font-size:18.7px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#142D43">and behaviour. The red rim protects</text>
-    <text id="copy-kernel2" x="56" y="404" style="font-family:Quicksand,sans-serif;font-size:18.7px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#142D43">his private instructions and keeps</text>
-    <text id="copy-kernel3" x="56" y="430" style="font-family:Quicksand,sans-serif;font-size:18.7px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#142D43">him within his remit.</text>
+    <text id="copy-kernel1" x="56" y="378" style="font-family:Quicksand,sans-serif;font-size:18.7px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#142D43">and behaviour. Security keeps him</text>
+    <text id="copy-kernel2" x="56" y="404" style="font-family:Quicksand,sans-serif;font-size:18.7px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#142D43">within his clinical remit.</text>
     <text id="title-logic" x="56" y="718" style="font-family:Quicksand,sans-serif;font-size:28px;font-weight:700;letter-spacing:-0.75px;text-anchor:start;fill:#142D43">Logic</text>
     <text id="share-logic" x="431" y="718" style="font-family:Quicksand,sans-serif;font-size:25px;font-weight:700;letter-spacing:-0.6px;text-anchor:end;fill:#41596B">6%</text>
-    <text id="copy-logic0" x="56" y="772" style="font-family:Quicksand,sans-serif;font-size:18.7px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#142D43">Guides Alan through the five steps</text>
-    <text id="copy-logic1" x="56" y="798" style="font-family:Quicksand,sans-serif;font-size:18.7px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#142D43">of a consultation. In an emergency,</text>
+    <text id="copy-logic0" x="56" y="772" style="font-family:Quicksand,sans-serif;font-size:18.7px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#142D43">Guides the consultation through</text>
+    <text id="copy-logic1" x="56" y="798" style="font-family:Quicksand,sans-serif;font-size:18.7px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#142D43">five steps. In an emergency,</text>
     <text id="copy-logic2" x="56" y="824" style="font-family:Quicksand,sans-serif;font-size:18.7px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#142D43">immediate action takes priority.</text>
     <text id="title-crystallised" x="1169" y="475" style="font-family:Quicksand,sans-serif;font-size:28px;font-weight:700;letter-spacing:-0.75px;text-anchor:start;fill:#142D43">Crystallised intelligence</text>
     <text id="share-crystallised" x="1544" y="475" style="font-family:Quicksand,sans-serif;font-size:25px;font-weight:700;letter-spacing:-0.6px;text-anchor:end;fill:#41596B">80%</text>

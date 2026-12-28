@@ -18,7 +18,7 @@ Alan was designed with clinics in low- and middle-income countries (LMICs) in mi
 
 [![Alan 81 poster. Five steps guide a consultation from the first details to a diagnosis and plan. The diagrams show how Alan works, how the evaluation harness tests him and how Alan Lab uses the results.](assets/alan-overview.png)](assets/Alan-poster-A3-authored.pdf)
 
-[View or print the A3 poster](assets/Alan-poster-A3-authored.pdf) · [Explore Alan’s evolution](#alan-evolution)
+[Print A3 (PDF)](assets/Alan-poster-A3-authored.pdf) · [Alan Evolution](#alan-evolution)
 
 ## Use Alan
 
@@ -67,7 +67,7 @@ Which question did Alan miss? Which reply should we keep? In [Alan Lab](lab/READ
 
 [![Inside Alan 81. The Kernel occupies 14%, Logic 6% and crystallised intelligence 80%. The five numbered steps run clockwise from core details to diagnosis and plan.](https://raw.githubusercontent.com/Spider201866/alan/b6338ba843991362c8c46cb36e4dd07fc8008a4b/assets/inside-alan-81.png)](assets/inside-alan-81.pdf)
 
-[Print the A4 diagram](assets/inside-alan-81.pdf) · [Edit the drawing in Inkscape](assets/inside-alan-81.svg)
+[Print A4 (PDF)](assets/inside-alan-81.pdf) · [Edit SVG (Inkscape)](assets/inside-alan-81.svg)
 
 - **Kernel (14%)** combines Core, Role and Security. It defines Alan’s character, purpose and behaviour. Security keeps him within his clinical remit.
 - **Logic (6%)** guides the consultation through five steps. In an emergency, immediate action takes priority. The steps run clockwise from the top. Larger sectors indicate longer instructions.
@@ -81,7 +81,7 @@ In a 4K context window, Alan’s early 2.8K prompt left about 1.2K tokens for fi
 
 [![Alan Evolution. The timeline follows Arclight AI, the introduction of reflection and skin care, the 33-word limit and the development of Alan Lab through to Alan 81.](assets/alan-evolution.png)](assets/alan-evolution.pdf)
 
-[Print the A4 chart](assets/alan-evolution.pdf) · [Edit the chart in Inkscape](assets/alan-evolution.svg) · [Read Alan’s history](BACKGROUND.md#timeline)
+[Print A4 (PDF)](assets/alan-evolution.pdf) · [Edit SVG (Inkscape)](assets/alan-evolution.svg) · [Project history](BACKGROUND.md#timeline)
 
 ## What Alan Does as a Learning Tool
 

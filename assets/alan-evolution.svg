@@ -159,22 +159,6 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <text class="" xml:space="preserve" x="129.000" y="152.000" text-anchor="end" font-weight="600" font-size="21" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="0">100</text>
 <path  d="M144.0000 145.0000 L1509.0000 145.0000" stroke="#E5ECF2" fill="none" stroke-width="1.0" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
 <path  d="M144 145 V627 H1509" stroke="#49667C" fill="none" stroke-width="2.3" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
-<g class="origins"><title>Origins</title>
-<path  d="M211.0000 165.0000 L211.0000 241.0000" stroke="#743FCE" fill="none" stroke-width="3" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text class="" xml:space="preserve" x="223.000" y="177.000" text-anchor="start" font-weight="700" font-size="16" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.28">Origins</text>
-<text class="" xml:space="preserve" x="223.000" y="198.000" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="0">Late 2022</text>
-<text class="" xml:space="preserve" x="305.000" y="198.000" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="0">First ChatGPT trials</text>
-<text class="" xml:space="preserve" x="223.000" y="217.000" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="0">24 Mar 23</text>
-<text class="" xml:space="preserve" x="305.000" y="217.000" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="0">Talkie Toaster trials</text>
-<text class="" xml:space="preserve" x="223.000" y="236.000" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="0">30 May 23</text>
-<text class="" xml:space="preserve" x="305.000" y="236.000" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="0">AtomsGPT proposal</text>
-</g>
-<g class="context-example"><title>June 2023 · 2.8K prompt tokens in a 4K context window</title>
-<path  d="M211.0000 260.0000 L211.0000 317.0000" stroke="#4454AD" fill="none" stroke-width="3" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text class="" xml:space="preserve" x="223.000" y="273.000" text-anchor="start" font-weight="700" font-size="16" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.28">The 4K limit</text>
-<text class="" xml:space="preserve" x="223.000" y="294.000" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.15">Alan’s 2.8K prompt left about 1.2K</text>
-<text class="" xml:space="preserve" x="223.000" y="312.000" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.15">for files, questions and replies.</text>
-</g>
 <g id="early-experiments"><title>30 November 2022 · ChatGPT launched. Early experiments leading to Arclight AI on 3 June 2023.</title>
 <path  stroke-dasharray="2 6" d="M167.6610878661088 625 C202.6610878661088 619 270.60251046025104 602.1587323182489 318.60251046025104 572.1587323182489" stroke="#758FA5" fill="none" stroke-width="3.0" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
 <circle id="talkie-toaster" data-date="2023-03-24" cx="260.6736" cy="599.8511" r="4.25" fill="#000000" stroke="none" stroke-width="0"><title>24 March 2023 · Talkie Toaster trials</title></circle>
@@ -579,132 +563,148 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <text class="" xml:space="preserve" x="1326.699" y="897.000" text-anchor="middle" font-weight="650" font-size="15" font-family="Quicksand,sans-serif" fill="#123C5A" letter-spacing="0">1.05M</text>
 </g>
 <path  d="M46.0000 915.0000 L1514.0000 915.0000" stroke="#D2DFE7" fill="none" stroke-width="1.5" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
-<g class="history-group" data-column="0"><title>Origins and early studies</title>
+<g class="history-group" data-column="0"><title>Early studies</title>
 <path  d="M46.0000 926.0000 L46.0000 1036.0000" stroke="#743FCE" fill="none" stroke-width="3" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text class="" xml:space="preserve" x="58.000" y="938.000" text-anchor="start" font-weight="700" font-size="16.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.25">Early studies</text>
+<text class="" xml:space="preserve" x="56.000" y="938.000" text-anchor="start" font-weight="700" font-size="16.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.25">Early studies</text>
+<g class="history-entry"><title>Late 2022 · First ChatGPT trials</title>
+<text class="" xml:space="preserve" x="56.000" y="958.000" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">Late 2022</text>
+<text class="" xml:space="preserve" x="128.000" y="958.000" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">First ChatGPT trials</text>
+</g>
+<g class="history-entry"><title>24 Mar 23 · Talkie Toaster trials</title>
+<text class="" xml:space="preserve" x="56.000" y="974.250" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">24 Mar 23</text>
+<text class="" xml:space="preserve" x="128.000" y="974.250" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">Talkie Toaster trials</text>
+</g>
+<g class="history-entry"><title>30 May 23 · AtomsGPT proposal</title>
+<text class="" xml:space="preserve" x="56.000" y="990.500" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">30 May 23</text>
+<text class="" xml:space="preserve" x="128.000" y="990.500" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">AtomsGPT proposal</text>
+</g>
+<g class="history-entry"><title>Early 4K context window</title>
+<text class="" xml:space="preserve" x="56.000" y="1009.000" text-anchor="start" font-weight="500" font-size="13.5" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">4K window · 2.8K for the prompt,</text>
+<text class="" xml:space="preserve" x="56.000" y="1025.250" text-anchor="start" font-weight="500" font-size="13.5" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">1.2K for files, questions and replies.</text>
+</g>
 <g class="history-entry"><title>3 Jun 23 · Eye and ear consultations</title>
-<text class="" xml:space="preserve" x="58.000" y="958.000" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">3 Jun 23</text>
-<text class="" xml:space="preserve" x="133.000" y="958.000" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">Eye and ear cases</text>
+<text class="" xml:space="preserve" x="280.000" y="958.000" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">3 Jun 23</text>
+<text class="" xml:space="preserve" x="349.000" y="958.000" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">Eye and ear cases</text>
 </g>
 <g class="history-entry"><title>6 Jun 23 · D-Day · six steps, reflection</title>
-<text class="" xml:space="preserve" x="58.000" y="974.250" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">6 Jun 23</text>
-<text class="" xml:space="preserve" x="133.000" y="974.250" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">D-Day · 6 steps, reflection</text>
+<text class="" xml:space="preserve" x="280.000" y="974.250" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">6 Jun 23</text>
+<text class="" xml:space="preserve" x="349.000" y="974.250" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">D-Day · 6 steps, reflection</text>
 </g>
 <g class="history-entry"><title>Oct 23 · Tom’s 50 cases</title>
-<text class="" xml:space="preserve" x="58.000" y="990.500" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">Oct 23</text>
-<text class="" xml:space="preserve" x="133.000" y="990.500" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">Tom’s 50 cases</text>
+<text class="" xml:space="preserve" x="280.000" y="990.500" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">Oct 23</text>
+<text class="" xml:space="preserve" x="349.000" y="990.500" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">Tom’s 50 cases</text>
 </g>
 <g class="history-entry"><title>Dec 23 · Calum’s 25 eye cases</title>
-<text class="" xml:space="preserve" x="58.000" y="1006.750" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">Dec 23</text>
-<text class="" xml:space="preserve" x="133.000" y="1006.750" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">Calum’s 25 eye cases</text>
+<text class="" xml:space="preserve" x="280.000" y="1006.750" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">Dec 23</text>
+<text class="" xml:space="preserve" x="349.000" y="1006.750" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">Calum’s 25 eye cases</text>
 </g>
 <g class="history-entry"><title>27 Mar 24 · BSc thesis on 12 cases</title>
-<text class="" xml:space="preserve" x="58.000" y="1023.000" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">27 Mar 24</text>
-<text class="" xml:space="preserve" x="133.000" y="1023.000" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">BSc thesis · 12 cases</text>
+<text class="" xml:space="preserve" x="280.000" y="1023.000" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">27 Mar 24</text>
+<text class="" xml:space="preserve" x="349.000" y="1023.000" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">BSc thesis · 12 cases</text>
 </g>
 </g>
-<g class="history-group" data-column="1"><title>From Flowise to AlanUI</title>
-<path  d="M334.0000 926.0000 L334.0000 1036.0000" stroke="#225EF2" fill="none" stroke-width="3" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text class="" xml:space="preserve" x="346.000" y="938.000" text-anchor="start" font-weight="700" font-size="16.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.25">Flowise to AlanUI</text>
+<g class="history-group" data-column="1"><title>Flowise to AlanUI</title>
+<path  d="M519.0000 926.0000 L519.0000 1036.0000" stroke="#225EF2" fill="none" stroke-width="3" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="" xml:space="preserve" x="529.000" y="938.000" text-anchor="start" font-weight="700" font-size="16.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.25">Flowise to AlanUI</text>
 <g class="history-entry"><title>9 Jun 23 · Flowise setup request</title>
-<text class="" xml:space="preserve" x="346.000" y="958.000" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">9 Jun 23</text>
-<text class="" xml:space="preserve" x="423.000" y="958.000" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">Setup requested</text>
+<text class="" xml:space="preserve" x="529.000" y="958.000" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">9 Jun 23</text>
+<text class="" xml:space="preserve" x="600.000" y="958.000" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">Setup requested</text>
 </g>
 <g class="history-entry"><title>8 Aug 23 · First saved Alan chatflow</title>
-<text class="" xml:space="preserve" x="346.000" y="974.250" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">8 Aug 23</text>
-<text class="" xml:space="preserve" x="423.000" y="974.250" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">First saved chatflow</text>
+<text class="" xml:space="preserve" x="529.000" y="974.250" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">8 Aug 23</text>
+<text class="" xml:space="preserve" x="600.000" y="974.250" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">First saved chatflow</text>
 </g>
 <g class="history-entry"><title>12 Nov 23 · Alan 4 in Flowise</title>
-<text class="" xml:space="preserve" x="346.000" y="990.500" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">12 Nov 23</text>
-<text class="" xml:space="preserve" x="423.000" y="990.500" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">Alan 4 in Flowise</text>
+<text class="" xml:space="preserve" x="529.000" y="990.500" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">12 Nov 23</text>
+<text class="" xml:space="preserve" x="600.000" y="990.500" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">Alan 4 in Flowise</text>
 </g>
 <g class="history-entry"><title>18 Mar 24 · Plans for AlanUI</title>
-<text class="" xml:space="preserve" x="346.000" y="1006.750" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">18 Mar 24</text>
-<text class="" xml:space="preserve" x="423.000" y="1006.750" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">AlanUI plans</text>
+<text class="" xml:space="preserve" x="529.000" y="1006.750" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">18 Mar 24</text>
+<text class="" xml:space="preserve" x="600.000" y="1006.750" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">AlanUI plans</text>
 </g>
 <g class="history-entry"><title>24 Mar 24 · First AlanUI code</title>
-<text class="" xml:space="preserve" x="346.000" y="1023.000" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">24 Mar 24</text>
-<text class="" xml:space="preserve" x="423.000" y="1023.000" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">First AlanUI code</text>
+<text class="" xml:space="preserve" x="529.000" y="1023.000" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">24 Mar 24</text>
+<text class="" xml:space="preserve" x="600.000" y="1023.000" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">First AlanUI code</text>
 </g>
 </g>
-<g class="history-group" data-column="2"><title>Codex and prompt changes</title>
-<path  d="M609.0000 926.0000 L609.0000 1036.0000" stroke="#007669" fill="none" stroke-width="3" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text class="" xml:space="preserve" x="621.000" y="938.000" text-anchor="start" font-weight="700" font-size="16.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.25">Codex &amp; prompt edits</text>
+<g class="history-group" data-column="2"><title>Codex &amp; prompt edits</title>
+<path  d="M743.0000 926.0000 L743.0000 1036.0000" stroke="#007669" fill="none" stroke-width="3" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="" xml:space="preserve" x="753.000" y="938.000" text-anchor="start" font-weight="700" font-size="16.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.25">Codex &amp; prompt edits</text>
 <g class="history-entry"><title>5 Jun 25 · Codex work on AlanUI</title>
-<text class="" xml:space="preserve" x="621.000" y="958.000" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">5 Jun 25</text>
-<text class="" xml:space="preserve" x="713.000" y="958.000" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">AlanUI in Codex</text>
+<text class="" xml:space="preserve" x="753.000" y="958.000" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">5 Jun 25</text>
+<text class="" xml:space="preserve" x="834.000" y="958.000" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">AlanUI in Codex</text>
 </g>
 <g class="history-entry"><title>15 Feb 26 · Prompt work in Codex</title>
-<text class="" xml:space="preserve" x="621.000" y="974.250" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">15 Feb 26</text>
-<text class="" xml:space="preserve" x="713.000" y="974.250" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">Prompt in Codex</text>
+<text class="" xml:space="preserve" x="753.000" y="974.250" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">15 Feb 26</text>
+<text class="" xml:space="preserve" x="834.000" y="974.250" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">Prompt in Codex</text>
 </g>
 <g class="history-entry"><title>Mar–Apr 26 · Child &amp; vet modules pruned</title>
-<text class="" xml:space="preserve" x="621.000" y="990.500" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">Mar–Apr 26</text>
-<text class="" xml:space="preserve" x="713.000" y="990.500" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">Child &amp; vet modules pruned</text>
+<text class="" xml:space="preserve" x="753.000" y="990.500" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">Mar–Apr 26</text>
+<text class="" xml:space="preserve" x="834.000" y="990.500" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">Child &amp; vet modules pruned</text>
 </g>
 <g class="history-entry"><title>7 Apr 26 · Chain-of-thought trials</title>
-<text class="" xml:space="preserve" x="621.000" y="1006.750" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">7 Apr 26</text>
-<text class="" xml:space="preserve" x="713.000" y="1006.750" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">Chain-of-thought trials</text>
+<text class="" xml:space="preserve" x="753.000" y="1006.750" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">7 Apr 26</text>
+<text class="" xml:space="preserve" x="834.000" y="1006.750" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">Chain-of-thought trials</text>
 </g>
 <g class="history-entry"><title>23 Jun 26 · First GitHub release · v0.1.0</title>
-<text class="" xml:space="preserve" x="621.000" y="1023.000" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">23 Jun 26</text>
-<text class="" xml:space="preserve" x="713.000" y="1023.000" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">GitHub launch · v0.1.0</text>
+<text class="" xml:space="preserve" x="753.000" y="1023.000" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">23 Jun 26</text>
+<text class="" xml:space="preserve" x="834.000" y="1023.000" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">GitHub launch · v0.1.0</text>
 </g>
 <g class="history-entry"><title>12 Jul 26 · Dagim used v0.1.0</title>
-<text class="" xml:space="preserve" x="621.000" y="1039.250" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">12 Jul 26</text>
-<text class="" xml:space="preserve" x="713.000" y="1039.250" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">Dagim used v0.1.0</text>
+<text class="" xml:space="preserve" x="753.000" y="1039.250" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">12 Jul 26</text>
+<text class="" xml:space="preserve" x="834.000" y="1039.250" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">Dagim used v0.1.0</text>
 </g>
 </g>
 <g class="history-group" data-column="3"><title>Alan Lab</title>
-<path  d="M906.0000 926.0000 L906.0000 1036.0000" stroke="#193446" fill="none" stroke-width="3" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text class="" xml:space="preserve" x="918.000" y="938.000" text-anchor="start" font-weight="700" font-size="16.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.25">Alan Lab</text>
+<path  d="M1018.0000 926.0000 L1018.0000 1036.0000" stroke="#193446" fill="none" stroke-width="3" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="" xml:space="preserve" x="1028.000" y="938.000" text-anchor="start" font-weight="700" font-size="16.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.25">Alan Lab</text>
 <g class="history-entry"><title>23 Aug 26 · Worker and judge pilots</title>
-<text class="" xml:space="preserve" x="918.000" y="958.000" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">23 Aug 26</text>
-<text class="" xml:space="preserve" x="1020.000" y="958.000" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">Worker &amp; judge pilots</text>
+<text class="" xml:space="preserve" x="1028.000" y="958.000" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">23 Aug 26</text>
+<text class="" xml:space="preserve" x="1121.000" y="958.000" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">Worker &amp; judge pilots</text>
 </g>
 <g class="history-entry"><title>30 Aug–2 Sep · 10, 25, 50 and 100 cases</title>
-<text class="" xml:space="preserve" x="918.000" y="974.250" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">30 Aug–2 Sep</text>
-<text class="" xml:space="preserve" x="1020.000" y="974.250" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">10, 25, 50, 100 cases</text>
+<text class="" xml:space="preserve" x="1028.000" y="974.250" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">30 Aug–2 Sep</text>
+<text class="" xml:space="preserve" x="1121.000" y="974.250" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">10, 25, 50, 100 cases</text>
 </g>
 <g class="history-entry"><title>5 Sep 26 · 250-case trial · 249 judged</title>
-<text class="" xml:space="preserve" x="918.000" y="990.500" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">5 Sep 26</text>
-<text class="" xml:space="preserve" x="1020.000" y="990.500" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">250 cases · 249 judged</text>
+<text class="" xml:space="preserve" x="1028.000" y="990.500" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">5 Sep 26</text>
+<text class="" xml:space="preserve" x="1121.000" y="990.500" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">250 cases · 249 judged</text>
 </g>
 <g class="history-entry"><title>7 Sep 26 · First full 250-case run</title>
-<text class="" xml:space="preserve" x="918.000" y="1006.750" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">7 Sep 26</text>
-<text class="" xml:space="preserve" x="1020.000" y="1006.750" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">First full 250-case run</text>
+<text class="" xml:space="preserve" x="1028.000" y="1006.750" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">7 Sep 26</text>
+<text class="" xml:space="preserve" x="1121.000" y="1006.750" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">First full 250-case run</text>
 </g>
 <g class="history-entry"><title>14 Sep 26 · Alan Lab plan</title>
-<text class="" xml:space="preserve" x="918.000" y="1023.000" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">14 Sep 26</text>
-<text class="" xml:space="preserve" x="1020.000" y="1023.000" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">Lab plan</text>
+<text class="" xml:space="preserve" x="1028.000" y="1023.000" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">14 Sep 26</text>
+<text class="" xml:space="preserve" x="1121.000" y="1023.000" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">Lab plan</text>
 </g>
 </g>
-<g class="history-group" data-column="4"><title>From testing to early RSI</title>
-<path  d="M1214.0000 926.0000 L1214.0000 1036.0000" stroke="#CB2539" fill="none" stroke-width="3" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text class="" xml:space="preserve" x="1226.000" y="938.000" text-anchor="start" font-weight="700" font-size="16.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.25">Testing &amp; early RSI</text>
+<g class="history-group" data-column="4"><title>Testing &amp; early RSI</title>
+<path  d="M1276.0000 926.0000 L1276.0000 1036.0000" stroke="#CB2539" fill="none" stroke-width="3" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="" xml:space="preserve" x="1286.000" y="938.000" text-anchor="start" font-weight="700" font-size="16.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.25">Testing &amp; early RSI</text>
 <g class="history-entry"><title>17 Oct 26 · 250-case bank reviewed</title>
-<text class="" xml:space="preserve" x="1226.000" y="958.000" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">17 Oct 26</text>
-<text class="" xml:space="preserve" x="1306.000" y="958.000" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">250-case review</text>
+<text class="" xml:space="preserve" x="1286.000" y="958.000" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">17 Oct 26</text>
+<text class="" xml:space="preserve" x="1358.000" y="958.000" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">250-case review</text>
 </g>
 <g class="history-entry"><title>Nov 26 · Q Alan · 250 cases</title>
-<text class="" xml:space="preserve" x="1226.000" y="974.250" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">Nov 26</text>
-<text class="" xml:space="preserve" x="1306.000" y="974.250" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">Q Alan · 250 cases</text>
+<text class="" xml:space="preserve" x="1286.000" y="974.250" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">Nov 26</text>
+<text class="" xml:space="preserve" x="1358.000" y="974.250" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">Q Alan · 250 cases</text>
 </g>
 <g class="history-entry"><title>12 Dec 26 · Q vs C · 500 consultations</title>
-<text class="" xml:space="preserve" x="1226.000" y="990.500" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">12 Dec 26</text>
-<text class="" xml:space="preserve" x="1306.000" y="990.500" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">Q vs C · 500 dialogues</text>
+<text class="" xml:space="preserve" x="1286.000" y="990.500" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">12 Dec 26</text>
+<text class="" xml:space="preserve" x="1358.000" y="990.500" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">Q vs C · 500 dialogues</text>
 </g>
 <g class="history-entry"><title>18 Dec 26 · Alan 26 · rules aligned</title>
-<text class="" xml:space="preserve" x="1226.000" y="1006.750" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">18 Dec 26</text>
-<text class="" xml:space="preserve" x="1306.000" y="1006.750" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">Alan 26 · rules aligned</text>
+<text class="" xml:space="preserve" x="1286.000" y="1006.750" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">18 Dec 26</text>
+<text class="" xml:space="preserve" x="1358.000" y="1006.750" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">Alan 26 · rules aligned</text>
 </g>
 <g class="history-entry"><title>20 Dec 26 · Alan 63 · AI-led revisions</title>
-<text class="" xml:space="preserve" x="1226.000" y="1023.000" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">20 Dec 26</text>
-<text class="" xml:space="preserve" x="1306.000" y="1023.000" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">Alan 63 · AI-led edits</text>
+<text class="" xml:space="preserve" x="1286.000" y="1023.000" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">20 Dec 26</text>
+<text class="" xml:space="preserve" x="1358.000" y="1023.000" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">Alan 63 · AI-led edits</text>
 </g>
 <g class="history-entry"><title>28 Dec 26 · Alan 81 · prompt revisions</title>
-<text class="" xml:space="preserve" x="1226.000" y="1039.250" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">28 Dec 26</text>
-<text class="" xml:space="preserve" x="1306.000" y="1039.250" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">Alan 81 · prompt edits</text>
+<text class="" xml:space="preserve" x="1286.000" y="1039.250" text-anchor="start" font-weight="650" font-size="13.5" font-family="Quicksand,sans-serif" fill="#142D43" letter-spacing="-0.12">28 Dec 26</text>
+<text class="" xml:space="preserve" x="1358.000" y="1039.250" text-anchor="start" font-weight="500" font-size="14" font-family="Quicksand,sans-serif" fill="#4A6276" letter-spacing="-0.18">Alan 81 · prompt edits</text>
 </g>
 </g>
 <path  d="M46.0000 1050.0000 L1514.0000 1050.0000" stroke="#D2DFE7" fill="none" stroke-width="1.4" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>

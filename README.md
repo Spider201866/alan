@@ -63,14 +63,14 @@ Which question did Alan miss? Which reply should we keep? In [Alan Lab](lab/READ
 
 ## Inside the agent
 
-**Examples and Memory make up 80% of Alan 81’s prompt.** The diagram groups his 500 rules, examples and notes into three parts. Each area reflects its share of the 26,887 tokens in the compiled prompt. The grey surround represents the language model that uses the prompt to write each reply.
+**Examples and Memory make up 80% of Alan 81’s prompt.** Three components shape the clinical dialogue. Together they contain 500 rules, examples and notes. Each area reflects its share of the 26,887 tokens in the compiled prompt. The grey surround represents the language model that uses the prompt to write each reply.
 
-[![Inside Alan 81. The Kernel occupies 14%, Logic 6% and crystallised intelligence 80%. The five numbered steps run clockwise from core details to diagnosis and plan.](https://raw.githubusercontent.com/Spider201866/alan/374fbf725eb9f7e89d5aa43b86d4e00762c0c552/assets/inside-alan-81.png)](assets/inside-alan-81.pdf)
+[![Inside Alan 81. The Kernel occupies 14%, Logic 6% and crystallised intelligence 80%. The five numbered steps run clockwise from core details to diagnosis and plan.](https://raw.githubusercontent.com/Spider201866/alan/b6338ba843991362c8c46cb36e4dd07fc8008a4b/assets/inside-alan-81.png)](assets/inside-alan-81.pdf)
 
 [Print the A4 diagram](assets/inside-alan-81.pdf) · [Edit the drawing in Inkscape](assets/inside-alan-81.svg)
 
-- **Kernel (14%)** combines Core, Role and Security. The black centre defines who Alan is and how he helps health workers. The red rim marks the rules that keep Alan within his remit and protect his private instructions.
-- **Logic (6%)** guides the dialogue. Read the orange-red ring clockwise from 1 at the top. Larger sectors indicate longer instructions. Immediate action takes priority in an emergency.
+- **Kernel (14%)** combines Core, Role and Security. It defines Alan’s character, purpose and behaviour. Security keeps him within his clinical remit.
+- **Logic (6%)** guides the consultation through five steps. In an emergency, immediate action takes priority. The steps run clockwise from the top. Larger sectors indicate longer instructions.
 - **Crystallised intelligence (80%)** brings together **Examples (44%)** in the darker ring and **Memory (36%)** in the lighter ring. Examples show how to ask questions and explain a plan. Memory holds clinical notes and practical guidance.
 
 Blue marks eyes, green ENT and violet skin. In each of these Memory sections, a fine white line marks off the notes on tropical medicine and care in low-resource settings.

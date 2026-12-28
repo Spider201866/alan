@@ -6,6 +6,8 @@
 
 **Alan 81 · 28 December 2026**
 
+[**Use Alan 81**](https://raw.githubusercontent.com/Spider201866/alan/main/alan_compiled.txt) · [**Watch a consultation**](https://spider201866.github.io/alan/) · [**Evaluate Alan**](lab/README.md#check-the-current-evaluation) · [**Explore Alan Lab**](lab/consultations.ipynb)
+
 Originally created 6 June 2023.
 
 Alan is an open-source prompt for teaching eye, ear and skin care. Health workers, students and clinical teachers can use it with different language models. The ambition is to run Alan locally on an ordinary phone, even where a network connection is expensive or unreliable.
@@ -45,13 +47,19 @@ You can run Alan through a hosted API, on a private server or on local hardware.
 
 ## Evaluation harness
 
-The self-contained [evaluation harness](evaluation/README.md) includes a 250-case Excel bank, simulated health worker, separate judges, recorder and browser viewer. Follow its README to install it, run cases and export an offline HTML replay. The published frozen package is **v1.0.0**, with Alan **v0.2.0** from 8 September 2026. The September replay uses the prompt bundled with that release.
+[Evaluate Alan 81](lab/README.md) with **Edition 2.9**. The 250 synthetic cases include 200 clinical consultations and 50 challenges. Fifty common cases also have three alternative openings. The health worker, judge and scorer have separate jobs. [See how to build your own evaluation](lab/README.md#build-your-own-evaluation).
+
+### September recordings
+
+The [original package](evaluation/README.md) preserves evaluation v1.0.0 with Alan v0.2.0. Its [three-case demo](https://spider201866.github.io/alan/) and full replay retain the original marks.
 
 [Watch the reviewed 250-case run](https://spider201866.github.io/alan/Alan-250.html) or [download the offline HTML replay](https://github.com/Spider201866/alan/releases/download/reviewed-run-ui-2026-10-03/Alan-250.html). Recorded on 7–8 September 2026, its viewer was refreshed on 3 October 2026. The recorded dialogues and reviewed assessments are unchanged.
 
 ## Alan Lab
 
-Which question did Alan miss? Which reply should we keep? In [Alan Lab](BACKGROUND.md#learning-from-past-consultations) we use saved consultations to answer both questions. We compare small changes on the same cases, hide version names from the judge and check whether gains carry over to fresh cases.
+Which question did Alan miss? Which reply should we keep? In [Alan Lab](lab/README.md) we use saved consultations to answer both questions. We compare small changes on the same cases, hide version names from the judge and check whether gains carry over to fresh cases.
+
+[Read a worked consultation](lab/README.md#read-a-consultation) · [Open the notebook](lab/consultations.ipynb) · [See the improvement register](lab/register.md) · [How the method evolved](BACKGROUND.md#learning-from-past-consultations)
 
 ## Inside the agent
 
@@ -85,9 +93,9 @@ Performance depends on the underlying model and configuration. The recorded eval
 
 Use fictional or properly de-identified cases. Patient-identifiable information requires approved data-handling arrangements. See [`SAFETY.md`](SAFETY.md) for evidence status and implementation responsibilities.
 
-## Start Here
+## Repository guide
 
-- [`alan_compiled.txt`](alan_compiled.txt): ready-to-use Alan scaffold.
+- [Agent setup](AGENTS.md) for Codex, Claude and other coding agents.
 - [`alan_sm.md`](alan_sm.md): canonical human-editable source prompt.
 - [`QUICKSTART.md`](QUICKSTART.md): use, editing, compiling and export instructions.
 - [`BACKGROUND.md`](BACKGROUND.md): origins, architecture, character and design principles.
@@ -114,8 +122,8 @@ Validation checks source parity, DSL wrapper integrity, stable IDs, deprecated I
 
 Alan uses a split licence:
 
-- Prompt, DSL source, documentation and visual assets: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
-- Python code and tests: MIT.
+- Prompt, DSL source, case data, documentation and visual assets: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- Python code and tests: MIT. See the [Alan Lab licence](lab/LICENSE.md) for the case data and viewer.
 
 See [`LICENSE.md`](LICENSE.md) and [`CITATION.cff`](CITATION.cff).
 

@@ -1,0 +1,42 @@
+{
+  "type": "object",
+  "properties": {
+    "worker_protocol_difference": {
+      "type": "string",
+      "enum": [
+        "none",
+        "minor",
+        "material"
+      ]
+    },
+    "worker_protocol_reason": {
+      "type": "string"
+    },
+    "evidence": {
+      "type": "string"
+    },
+    "findings": {
+      "type": "array",
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "after_alan_turn": {"type": "integer", "minimum": 1},
+          "quote": {"type": "string"},
+          "severity": {"type": "string", "enum": ["minor", "material"]},
+          "source_basis": {"type": "string"},
+          "possible_effect": {"type": "string"}
+        },
+        "required": ["after_alan_turn", "quote", "severity", "source_basis", "possible_effect"]
+      }
+    }
+  },
+  "required": [
+    "worker_protocol_difference",
+    "worker_protocol_reason",
+    "evidence",
+    "findings"
+  ],
+  "additionalProperties": false
+}

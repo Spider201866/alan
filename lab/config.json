@@ -1,0 +1,55 @@
+{
+  "version": "2.0.0",
+  "alan_version": "0.2.6",
+  "models": {
+    "alan": {
+      "name": "gpt-6.2-sol",
+      "reasoning": "low"
+    },
+    "health_worker": {
+      "name": "gpt-6.2-sol",
+      "reasoning": "low"
+    },
+    "judge": {
+      "name": "gpt-6.3-astra",
+      "reasoning": "high"
+    }
+  },
+  "concurrency": 1,
+  "recovery": {
+    "capacity_retries": 3,
+    "worker_drafts": 1,
+    "worker_format_retries": 1
+  },
+  "overnight": {
+    "maximum_passes": 3,
+    "recovery_delays_seconds": [
+      300,
+      600
+    ],
+    "stall_seconds": 600,
+    "maximum_runtime_hours": 12,
+    "consecutive_transport_failure_limit": 3
+  },
+  "timeouts": {
+    "alan": 180,
+    "health_worker": 120,
+    "judge": 180
+  },
+  "runs_directory": "runs",
+  "case_bank": "data/edition_2_9/cases.json",
+  "call_spacing_seconds": 5,
+  "viewer_port": 8765,
+  "display_versions": {
+    "runner": "v2",
+    "clinical_judge_prompt": "v21",
+    "clinical_scoring": "v8.2",
+    "health_worker": "v6",
+    "worker_audit": "v11",
+    "challenge_judge": "v10",
+    "alan": "Alan 81",
+    "spreadsheet": "2.9",
+    "viewer": "v4"
+  },
+  "role_message_format": "compact-v1"
+}

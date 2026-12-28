@@ -1,6 +1,6 @@
 # Quick Start
 
-This guide covers three common tasks: trying Alan with a teaching case, editing the scaffold and exporting prompt-ready text.
+For Alan 81 alone, [open the ready-to-use text](https://raw.githubusercontent.com/Spider201866/alan/main/alan_compiled.txt). To see an example, [watch a September consultation](https://spider201866.github.io/alan/). For evaluation use [Alan Lab and Edition 2.9](lab/README.md).
 
 ## 1. Get the Repository
 
@@ -9,7 +9,14 @@ git clone https://github.com/Spider201866/alan.git
 cd alan
 ```
 
-Alan currently uses only the Python standard library for its compiler and validation checks.
+The compiler, release check and recorded example use only the Python standard library. Try these from the repository root.
+
+```sh
+python lab/verify.py
+python lab/example.py
+```
+
+For automated setup see [AGENTS.md](AGENTS.md).
 
 ## 2. Use Alan for a Teaching Case
 

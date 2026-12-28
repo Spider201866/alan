@@ -76,9 +76,11 @@ The dates below record surviving examples and milestones. An idea may have been 
 
 ## Learning from past consultations
 
-The [evaluation harness](evaluation/README.md) records the exchange between a simulated health worker and Alan, together with the judge’s assessment. In **Alan Lab** we go back to those exchanges. If Alan reaches the wrong conclusion, we look for the first question or finding that might have changed it. We also look for cases where he got it right and record what worked.
+The [evaluation harness](lab/README.md#build-your-own-evaluation) records the exchange between a simulated health worker and Alan, together with the judge’s assessment. In **Alan Lab** we go back to those exchanges. If Alan reaches the wrong conclusion, we look for the first question or finding that might have changed it. We also look for cases where he got it right and record what worked.
 
 In December 2026 we gave 50 common teaching cases three alternative opening lines each. Changing how someone describes a problem makes it possible to ask whether Alan recognises the same clinical picture. The wording itself needed review. Saying a symptom gets *worse* while cooking can imply it was already present. Saying it happens *when* cooking leaves that open.
+
+[Follow a recorded example](lab/consultations.ipynb) and [see the improvement register](lab/register.md). The [September harness](evaluation/README.md) remains available with its original inputs.
 
 Alan Lab uses a four-stage cycle.
 

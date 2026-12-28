@@ -1,5 +1,11 @@
 # Changelog
 
+## Alan 81 v0.2.6 — 2026-12-28
+
+- Published [Alan Lab](lab/README.md) with Edition 2.9, health worker 6, clinical judge 21, worker audit 11, challenge judge 10 and scorer 8.2.
+- Added [agent setup](AGENTS.md), an offline example, a [worked notebook](lab/consultations.ipynb) and a [sample improvement register](lab/register.md).
+- The compiled Alan 81 text is identical to the preceding main commit. The September package, recorded results and earlier tags are unchanged.
+
 ## Alan 81 on main — 2026-12-28
 
 - Renamed the opening heading from `# AGENT` to `# CORE`. Alan is the agent. Core sets his operating rules and Role describes his clinical work. This is the only change to the compiled text. The 500 rule IDs, tags and groups are unchanged.

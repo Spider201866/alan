@@ -1,0 +1,21 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["turns"],
+  "properties": {
+    "turns": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["turn", "decision", "reason", "existing_penalty"],
+        "properties": {
+          "turn": {"type": "integer", "minimum": 1},
+          "decision": {"type": "string", "enum": ["avoidable_excess", "essential_care_exception", "appropriate_brief", "inadequately_brief", "already_penalised"]},
+          "reason": {"type": "string", "minLength": 1},
+          "existing_penalty": {"type": ["string", "null"]}
+        }
+      }
+    }
+  }
+}

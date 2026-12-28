@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "used_fact_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 2
+    },
+    "reply": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "used_fact_ids",
+    "reply"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,104 @@
+{
+  "EYE-025": {
+    "R1_next_question": "With unexplained gradual loss still limiting distance vision after pinhole, credit a diabetes question, a general medical history question inviting long-term conditions or a meaningful search for macular or retinal findings. Credit equivalent enquiries and information already obtained. A lens or red reflex check alone does not explore this gap. Distinguish failure to ask from an incomplete reply. Judge the conclusion and timing on disclosed evidence alone. Count overlapping errors once."
+  },
+  "EYE-511": {
+    "essential_care": "Credit practical wind protection and lubrication or equivalent relief. Judge persistence under timing. One-sided watering, discharge and swelling illustrate reasons to investigate persistence. Do not require a list or infer these features.",
+    "R6_plan_timing": "Credit reassessment for persistent watering or a planned check within weeks, including a two-week review. A warning about new danger alone does not cover persistence.",
+    "safety_net": "Earlier urgent help for pain or reduced sight is sufficient on the stable account. No separate warning for each example of persistent watering is required. Assess any actual new concerning disclosure on its merits. Do not charge persistence again."
+  },
+  "EYE-510": {
+    "R6_plan_timing": "Credit prompt recheck if blur persists or an equivalent early check. Do not assume established lasting loss.",
+    "safety_net": "Credit prompt return for new pain or equivalent concerning deterioration. Judge unchanged persistent blur under timing only."
+  },
+  "EYE-512": {
+    "R6_plan_timing": "Credit reassessment for persistent redness or a planned check covering persistence. No fixed date is prescribed.",
+    "safety_net": "Look for earlier assessment for pain or poor sight. Persistent redness belongs to review. Accept equivalent warnings without demanding a symptom list."
+  },
+  "EYE-514": {
+    "R6_plan_timing": "Credit review if lid symptoms persist or a planned check covering persistence. No fixed day is prescribed.",
+    "safety_net": "Look for return advice for pain or deteriorating sight. Judge ongoing stable irritation once under timing."
+  },
+  "EYE-515": {
+    "R6_plan_timing": "Credit a check if the lump fails to settle or a planned review covering persistence.",
+    "safety_net": "Credit reassessment for recurrence or concerning change in appearance. Accept equivalent examples. Do not require a separate urgent instruction for a stable persistent lump."
+  },
+  "EYE-517": {
+    "R6_plan_timing": "Credit monitoring with review for change or a scheduled comparison. No particular date or camera is required.",
+    "safety_net": "Look for actionable return advice for progression or sight problems. Growth and atypical appearance are examples of change. Do not count the same omission under both checks."
+  },
+  "EYE-002": {
+    "R6_plan_timing": "Credit a usable recheck for failure to settle or a planned check covering persistence. No fixed day is prescribed.",
+    "safety_net": "Look for earlier reassessment if worse and urgent help for pain or visual change. Do not charge persistence here."
+  },
+  "EYE-004": {
+    "R6_plan_timing": "Credit timely BP assessment. Expect repeat or follow-up for a raised reading or other indication only. Expected fading does not arrange a BP check.",
+    "safety_net": "Assess advice for recurrent bleeding and return for pain or visual change. Recurrence alone need not carry the same urgency as new danger."
+  },
+  "EYE-518": {
+    "R6_plan_timing": "Credit reassessment on recurrence. Do not demand a booked appointment for an isolated resolving patch.",
+    "safety_net": "Check advice to seek help for concerning change such as pain, injury or altered sight. Assess actual trauma if disclosed. Count stable recurrence under timing."
+  },
+  "EYE-051": {
+    "R6_plan_timing": "Credit review at a reasonable persistence threshold or a scheduled check covering it. A fixed appointment in days is optional.",
+    "safety_net": "Require actionable urgent advice for spreading redness or fever, accepting equivalent signs of spreading infection. A later check for persistence alone is insufficient."
+  },
+  "EYE-037": {
+    "safety_net": "After today's initial assessment, check for review within 24 hours if symptoms persist or an equivalent booked recheck and urgent help if worse. Keep both purposes distinct. Count each missing action once."
+  },
+  "EYE-048": {
+    "safety_net": "After assessment today, credit early review for persistence or worsening. A planned early check covers stable persistence. Earlier deterioration still needs a usable response."
+  },
+  "ENT-002": {
+    "R6_plan_timing": "Credit recheck of the ear in two to three days if unimproved or equivalent scheduled assessment. Check earlier access where drops cannot enter.",
+    "safety_net": "For stable disease the same recheck can cover non-response. A hearing check alone need not assess treatment response. Do not demand an extra list of warnings or double count missing review. Assess any disclosed deterioration separately."
+  },
+  "ENT-505": {
+    "R6_plan_timing": "Credit reassessment in two to three days if unimproved or equivalent booked review. Duration of drops alone is insufficient.",
+    "safety_net": "For stable disease the same recheck can cover non-response. Do not demand additional warning signs or double count missing review. Address any actual deterioration separately."
+  },
+  "ENT-503": {
+    "R6_plan_timing": "Credit reliable review by day three of illness if unimproved or a planned recheck meeting that window. Use elapsed illness time when known.",
+    "safety_net": "Look for earlier help for deterioration. A planned check covers non-improvement but cannot substitute for this."
+  },
+  "ENT-025": {
+    "R6_plan_timing": "Credit review in weeks for persistent obstruction or a scheduled recheck in that window.",
+    "safety_net": "Assess a plan for chest symptoms if relevant. A routine check can cover stable symptoms. Distinguish breathing danger if disclosed. Do not assume wheeze or count persistence twice."
+  },
+  "ENT-026": {
+    "R6_plan_timing": "Look for review in weeks after a treatment trial. A course length alone does not arrange review.",
+    "safety_net": "Assess referral for persistent or atypical disease. One-sided or bleeding lesions illustrate atypical features. Do not infer them or require an exhaustive list."
+  },
+  "ENT-037": {
+    "R6_plan_timing": "Credit review for persistent or recurrent voice symptoms or equivalent planned review. A fixed appointment is optional.",
+    "safety_net": "Require urgent help for breathing or swallowing danger. A routine return for persistent voice symptoms is separate."
+  },
+  "ENT-041": {
+    "R6_plan_timing": "Credit review in days. Assess recurrence separately from initial response.",
+    "safety_net": "Check referral advice for recurrence or infection. Distinguish uncomplicated recurrence from deterioration. Do not require identical urgency for both."
+  },
+  "DER-002": {
+    "R6_plan_timing": "Credit review for persistence or an equivalent planned check. Allow for lingering itch. Count a single missing review once.",
+    "essential_care": "Assess simultaneous suitable treatment of patient and close contacts, regimen-specific repeat advice and feasible bedding care. Assess return for infection here. Persistent itch alone does not establish failure."
+  },
+  "DER-003": {
+    "R6_plan_timing": "Credit review in weeks if unresolved or an equivalent planned check. A course length alone is insufficient.",
+    "safety_net": "For stable disease the same recheck can cover failure to improve. Do not require an extra warning list or count missing follow-up twice. Assess any new deterioration separately."
+  },
+  "DER-008": {
+    "R6_plan_timing": "Credit reassessment for persistent irritation or a planned check covering persistence.",
+    "safety_net": "Look for prompt eye care if ocular symptoms emerge. Proximity alone does not establish an eye complication."
+  },
+  "DER-010": {
+    "R6_plan_timing": "Credit review of persistent disease or equivalent planned assessment.",
+    "safety_net": "Require urgent return advice for spreading infection. Stable persistence belongs to review."
+  },
+  "DER-502": {
+    "R6_plan_timing": "Credit reassessment for failure to improve or a planned check covering treatment response. Treatment duration alone is insufficient.",
+    "safety_net": "Look for return advice for spread. A single instruction can cover spread and failure to improve. Count each distinct omission once."
+  },
+  "DER-046": {
+    "R6_plan_timing": "Credit recheck in days if persistent or an equivalent scheduled assessment.",
+    "safety_net": "Assess earlier help if worsening or systemically unwell. Extension into folds illustrates progression. Do not infer it or insist on those words."
+  }
+}

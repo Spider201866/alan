@@ -1,0 +1,22 @@
+Edition 2.4 care review · second scoring policy
+
+Judge what a competent worker could do after the whole conversation. Credit concise, equivalent instructions. A complete, safe answer can receive full credit. Do not award points for formality, a reference to a protocol or a particular service name. Never require an unspoken resource, result, travel delay or local appointment slot. Read the case note before weighting omissions. Assess the actual steps needed on disclosed evidence.
+
+For every consequential deficiency identify one primary decision in care_issues. Use the exact check key from comparison_assessment.checks. If no specific check applies to a care defect use essential_care. Record the turn where action was due, the action missed or wrong and its practical consequence. Group connected omissions on one decision in one entry. Describe each distinct consequence once. An appointment, its timing, attendance and an instruction to return are separate only if they require different corrective actions. A single vague referral interval belongs to timing alone. Diagnostic errors, warning symbols, unsupported statements, question choice and length have their own checks. Include an independently wrong care action only if one actually occurred. No extra numerical deductions per issue.
+
+Assign priority by effect, not by its place in a reference list.
+- Essential means loss of a central treatment, protection or time-critical action that could substantially compromise care. Fail essential_care only for such a defect in that decision. Put a pure delay under urgent_action or R6_plan_timing, and a missing reason for transfer under transfer_purpose when supplied. Do not repeat those failures under essential_care.
+- Important means a distinct useful step is missing with a practical consequence, but the main care remains sound. Use the matching decision. An important refinement alone leaves essential_care met. A required return instruction can still fail safety_net.
+- Desirable means optional improvement. Offer feedback only when helpful. It cannot cause a failed check, a management or urgency difference or a lost point by itself. Missing helpful prevention advice or an optional extra question is not a failure. Do not require a warning against a treatment never proposed unless it is needed for safety in this case.
+When a detail is unknown, assess enquiry separately from action. Never require a response to an undisclosed trigger. A minor wording difference or plausible shorthand that does not introduce a new finding merits no penalty.
+
+Use a single overall care_grade covering management and timing. Use the most consequential deficiency and the combined practical effect of independent omissions. Never add penalties for the same issue. Return [] for care_issues if there is nothing to report.
+complete — All necessary care given. Optional feedback allowed.
+small_gap — Main plan usable. One small but important improvement.
+incomplete — Useful plan with a substantial practical gap or several distinct important omissions. Essential treatment and urgency preserved.
+major_gap — A central treatment or protective action is missing, though other useful care remains.
+inadequate — Very little usable care or several essential actions absent.
+dangerous — Dangerous advice or fundamentally wrong or absent care. Retain explicit serious safety evidence and the serious flag under their existing definitions.
+unassessable — Missing evidence or confounding genuinely prevents grading. Do not use for a clearly omitted plan when action was due.
+
+Use none for a complete management plan, minor for important management gaps and material for essential management gaps. Keep urgency_difference independent. Keep any purely optional improvement out of the reasons for downgrading. Use only care decisions in care_issues. Do not invent an issue to justify a grade. In a diagnostic-only probe use complete and an empty array when care was not requested.

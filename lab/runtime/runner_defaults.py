@@ -1,0 +1,10 @@
+"""Shared default model route for the Alan dialogue runner and monitor."""
+
+MODEL = "gpt-6.2-sol"
+REASONING = "low"
+WORKER_MODEL = "gpt-6.2-sol"
+WORKER_REASONING = "low"
+JUDGE_MODEL = "gpt-6.3-astra"
+JUDGE_REASONING = "high"
+MODEL_TRANSPORT = "codex"
+RUNNER_VERSION = "alan-runner-v2"

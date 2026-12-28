@@ -39,7 +39,7 @@ cd alan
 
 Worked examples and clinical notes make up 80% of the prompt. The language model draws on them to decide what to ask next and how to explain its advice.
 
-[![Inside Alan 81. The Kernel occupies 14%, Logic 6% and crystallised intelligence 80%. The five numbered steps run clockwise from core details to diagnosis and plan.](https://raw.githubusercontent.com/Spider201866/alan/b6338ba843991362c8c46cb36e4dd07fc8008a4b/assets/inside-alan-81.png)](assets/inside-alan-81.pdf)
+[![Inside Alan 81. The five steps of Logic (6%) form a ring around the Kernel (14%). The two outer rings show Examples and Memory, which together make up 80% of the prompt.](https://raw.githubusercontent.com/Spider201866/alan/8678fa20d5f376082f10bf56f90dc3a2944d7845/assets/inside-alan-81.png)](assets/inside-alan-81.pdf)
 
 [Print A4 (PDF)](assets/inside-alan-81.pdf) · [Edit SVG (Inkscape)](assets/inside-alan-81.svg)
 

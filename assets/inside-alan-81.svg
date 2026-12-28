@@ -1,218 +1,141 @@
 <?xml version='1.0' encoding='utf-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="297mm" height="210mm" viewBox="0 0 1600 1131.313131" role="img" aria-labelledby="title desc">
   <title id="title">Inside Alan 81 · The agent and the consultation</title>
-  <desc id="desc">Six sections of the Alan 81 prompt, with area proportional to tokens. The two sliced rings show examples and memory. Stripes indicate the LMIC and tropical sections. The five Logic sectors run clockwise from the top. Their angles reflect the relative lengths of the five steps. Shared instructions contribute to the ring as a whole.</desc>
+  <desc id="desc">Three parts guide Alan through a five-step consultation. The Kernel combines Core, Role and Security. The red rim represents Security. The orange-red Logic ring shows the five steps clockwise from the top. The darker Examples ring and lighter Memory ring make up crystallised intelligence. The white gap separates Alan from the underlying language model. The grey fade is outside the token scale. Areas reflect text length. Fine white dividers mark notes on tropical conditions and care in low-resource settings. Alan 81 contains 26,887 tokens across 500 rules, examples and notes.</desc>
   <g id="page" inkscape:groupmode="layer" inkscape:label="Paper">
     <rect x="0" y="0" width="1600" height="1131.313131" fill="#ffffff" />
   </g>
   <g id="heading" inkscape:groupmode="layer" inkscape:label="Heading" transform="translate(0,-9)">
     <text x="55" y="87" style="font-family:Quicksand,sans-serif;font-size:66px;font-weight:700;letter-spacing:-2.4px;fill:#142D43">
-      <tspan fill="#F00000">Al</tspan>an 81</text>
-    <path d="M310,37 L310,99" stroke="#C9D6DE" stroke-width="2" fill="none" />
-    <text x="341" y="69" style="font-family:Quicksand,sans-serif;font-size:38px;font-weight:700;letter-spacing:-1px;text-anchor:start;fill:#142D43">Inside the agent</text>
-    <text x="342" y="104" style="font-family:Quicksand,sans-serif;font-size:23px;font-weight:500;letter-spacing:0px;text-anchor:start;fill:#41596B">Six sections guide a five-step consultation.</text>
-    <text x="1544" y="81" style="font-family:Quicksand,sans-serif;font-size:36px;font-weight:700;letter-spacing:-0.7px;text-anchor:end;fill:#142D43">26,887 tokens</text>
+      <tspan fill="#F00000">Al</tspan>an</text>
+    <text id="version-number" x="199" y="87" style="font-family:Quicksand,sans-serif;font-size:24px;font-weight:700;letter-spacing:-.4px;fill:#41596B">81</text>
+    <path d="M261,37 L261,99" stroke="#C9D6DE" stroke-width="2" fill="none" />
+    <text x="292" y="69" style="font-family:Quicksand,sans-serif;font-size:38px;font-weight:700;letter-spacing:-1px;text-anchor:start;fill:#142D43">Inside the agent</text>
+    <text x="293" y="104" style="font-family:Quicksand,sans-serif;font-size:23px;font-weight:500;letter-spacing:0px;text-anchor:start;fill:#41596B">Three components guide Alan’s clinical dialogue.</text>
+    <text x="1544" y="69" style="font-family:Quicksand,sans-serif;font-size:36px;font-weight:700;letter-spacing:-0.7px;text-anchor:end;fill:#142D43">26,887 tokens</text>
+    <text x="1544" y="104" style="font-family:Quicksand,sans-serif;font-size:20px;font-weight:550;letter-spacing:-0.2px;text-anchor:end;fill:#41596B">500 rules, examples and notes</text>
     <path d="M56,123 L1544,123" stroke="#C9D6DE" stroke-width="1.6" fill="none" />
   </g>
   <defs>
-    <pattern id="blue" patternUnits="userSpaceOnUse" width="10" height="1800" patternTransform="rotate(35)">
-      <rect width="10" height="1800" fill="#C5D6FF" />
-      <rect width="3.3" height="1800" fill="#879FDF" />
-    </pattern>
-    <pattern id="green" patternUnits="userSpaceOnUse" width="10" height="1800" patternTransform="rotate(35)">
-      <rect width="10" height="1800" fill="#C1F3D0" />
-      <rect width="3.3" height="1800" fill="#70BE92" />
-    </pattern>
-    <pattern id="violet" patternUnits="userSpaceOnUse" width="10" height="1800" patternTransform="rotate(35)">
-      <rect width="10" height="1800" fill="#E9D4FC" />
-      <rect width="3.3" height="1800" fill="#BB91DC" />
-    </pattern>
+<path id="llm-track" d="M429,538 A371,371 0 0 1 1171,538" />
+<radialGradient id="kernel-fade" gradientUnits="userSpaceOnUse" cx="800" cy="538" r="111.387"><stop offset="0.22" stop-color="#fff" stop-opacity="0"/><stop offset="0.72" stop-color="#fff" stop-opacity=".94"/><stop offset="1" stop-color="#fff"/></radialGradient>
+    <radialGradient id="model-wash" cx="800" cy="538" r="443" gradientUnits="userSpaceOnUse">
+      <stop offset="0.7675" stop-color="#BAC4CF"/>
+      <stop offset="0.830" stop-color="#C8D0D9"/>
+      <stop offset="0.904" stop-color="#E4E8ED"/>
+      <stop offset="0.961" stop-color="#F8F9FB"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </radialGradient>
   </defs>
-  <g id="rings" inkscape:groupmode="layer" inkscape:label="Six sections by token count" transform="translate(800,546) scale(1.03056) translate(-800,-538)">
-    <circle id="security" inkscape:label="Security" cx="800" cy="538" r="360.0000000" fill="#D42040">
-      <title>Security</title>
-    </circle>
-    <circle id="memory" inkscape:label="Memory" cx="800" cy="538" r="352.4495518" fill="#FFFFFF">
-      <title>Memory</title>
-    </circle>
-    <circle id="examples" inkscape:label="Examples" cx="800" cy="538" r="278.3599937" fill="#FFFFFF">
-      <title>Examples</title>
-    </circle>
-    <circle id="logic" inkscape:label="Logic" cx="800" cy="538" r="141.1615971" fill="#F33020">
-      <title>Logic · 1,560 tokens including 458 shared tokens</title>
-    </circle>
-    <g id="logic-steps" inkscape:label="Logic · five steps clockwise from the top">
-      <g transform="rotate(-71.5426497278 800 538)">
-      <path id="logic-step-1" inkscape:label="Core details · 438 tokens" d="M800.000000,426.612720 L800.000000,396.838403 A141.1615971,141.1615971 0 0 1 884.785238,650.863014 L866.902028,627.057537 A111.3872799,111.3872799 0 0 0 800.000000,426.612720 Z" fill="#F33020"><title>Core details · 438 tokens</title></path>
-      <path id="logic-step-2" inkscape:label="Questions · 88 tokens" d="M866.902028,627.057537 L884.785238,650.863014 A141.1615971,141.1615971 0 0 1 820.053177,677.729977 L815.823488,648.257623 A111.3872799,111.3872799 0 0 0 866.902028,627.057537 Z" fill="#F33020"><title>Questions · 88 tokens</title></path>
-      <path id="logic-step-3" inkscape:label="Differential diagnosis · 248 tokens" d="M815.823488,648.257623 L820.053177,677.729977 A141.1615971,141.1615971 0 0 1 665.115466,579.626423 L693.565802,570.846426 A111.3872799,111.3872799 0 0 0 815.823488,648.257623 Z" fill="#F33020"><title>Differential diagnosis · 248 tokens</title></path>
-      <path id="logic-step-4" inkscape:label="Reflection · 119 tokens" d="M693.565802,570.846426 L665.115466,579.626423 A141.1615971,141.1615971 0 0 1 668.864163,485.750707 L696.523810,496.771318 A111.3872799,111.3872799 0 0 0 693.565802,570.846426 Z" fill="#F33020"><title>Reflection · 119 tokens</title></path>
-      <path id="logic-step-5" inkscape:label="Diagnosis and plan · 209 tokens" d="M696.523810,496.771318 L668.864163,485.750707 A141.1615971,141.1615971 0 0 1 800.000000,396.838403 L800.000000,426.612720 A111.3872799,111.3872799 0 0 0 696.523810,496.771318 Z" fill="#F33020"><title>Diagnosis and plan · 209 tokens</title></path>
-      <path d="M800.000000,426.612720 L800.000000,396.838403" fill="none" stroke="#FFFFFF" stroke-width="1.75" stroke-opacity="0.57"/>
-      <path d="M866.902028,627.057537 L884.785238,650.863014" fill="none" stroke="#FFFFFF" stroke-width="1.75" stroke-opacity="0.57"/>
-      <path d="M815.823488,648.257623 L820.053177,677.729977" fill="none" stroke="#FFFFFF" stroke-width="1.75" stroke-opacity="0.57"/>
-      <path d="M693.565802,570.846426 L665.115466,579.626423" fill="none" stroke="#FFFFFF" stroke-width="1.75" stroke-opacity="0.57"/>
-      <path d="M696.523810,496.771318 L668.864163,485.750707" fill="none" stroke="#FFFFFF" stroke-width="1.75" stroke-opacity="0.57"/>
-      </g>
-      <text id="logic-number-1" x="800.442522" y="416.485229" style="font-family:Quicksand,sans-serif;font-size:13.6px;font-weight:700;text-anchor:middle;fill:#FFFFFF">1</text>
-      <text id="logic-number-2" x="925.953749" y="533.836217" style="font-family:Quicksand,sans-serif;font-size:13.6px;font-weight:700;text-anchor:middle;fill:#FFFFFF">2</text>
-      <text id="logic-number-3" x="879.846137" y="640.511240" style="font-family:Quicksand,sans-serif;font-size:13.6px;font-weight:700;text-anchor:middle;fill:#FFFFFF">3</text>
-      <text id="logic-number-4" x="755.375957" y="660.848341" style="font-family:Quicksand,sans-serif;font-size:13.6px;font-weight:700;text-anchor:middle;fill:#FFFFFF">4</text>
-      <text id="logic-number-5" x="678.398380" y="576.786218" style="font-family:Quicksand,sans-serif;font-size:13.6px;font-weight:700;text-anchor:middle;fill:#FFFFFF">5</text>
-    </g>
-    <circle id="role" inkscape:label="Role" cx="800" cy="538" r="111.3872799" fill="#565D65">
-      <title>Role</title>
-    </circle>
-    <circle id="agent" inkscape:label="Core" cx="800" cy="538" r="87.8195725" fill="#000000">
-      <title>Core</title>
-    </circle>
-  </g>
-  <g id="examples-slices" inkscape:groupmode="layer" inkscape:label="Examples · sections" transform="translate(800,546) scale(1.03056) translate(-800,-538)">
-    <path id="section-3-0" inkscape:label="Eyes" d="M651.922369,471.744350 L566.512159,435.471154 A18,18 0 0 1 557.617303,410.524809 A273.8599937,273.8599937 0 0 1 949.457354,308.518420 A18,18 0 0 1 953.855626,334.635346 L896.974263,407.950823 A18,18 0 0 1 873.645657,412.443257 A145.5615971,145.5615971 0 0 0 674.480250,464.291310 A18,18 0 0 1 651.922369,471.744350 Z" fill="#4C70CA">
-      <title>Eyes</title>
-    </path>
-    <path id="section-3-1" inkscape:label="Post-op cataract" d="M901.872834,411.751350 L958.754197,338.435872 A18,18 0 0 1 985.144876,336.206365 A273.8599937,273.8599937 0 0 1 1042.382697,410.524809 A18,18 0 0 1 1033.487841,435.471154 L948.077631,471.744350 A18,18 0 0 1 925.519750,464.291310 A145.5615971,145.5615971 0 0 0 903.318261,435.464564 A18,18 0 0 1 901.872834,411.751350 Z" fill="#3F5DA6">
-      <title>Post-op cataract</title>
-    </path>
-    <path id="section-3-2" inkscape:label="ENT" d="M950.501224,477.451030 L1035.911434,441.177834 A18,18 0 0 1 1060.039275,452.099642 A273.8599937,273.8599937 0 0 1 1059.698254,624.925904 A18,18 0 0 1 1035.527499,635.752409 L950.261102,599.142434 A18,18 0 0 1 940.044860,577.694026 A145.5615971,145.5615971 0 0 0 940.200417,498.858954 A18,18 0 0 1 950.501224,477.451030 Z" fill="#2A845B">
-      <title>ENT</title>
-    </path>
-    <path id="section-3-4" inkscape:label="General how-to" d="M947.815008,604.839506 L1033.081405,641.449480 A18,18 0 0 1 1041.877743,666.430734 A273.8599937,273.8599937 0 0 1 810.431003,811.661269 A18,18 0 0 1 791.763194,792.874266 L795.887688,700.172393 A18,18 0 0 1 812.343512,683.037293 A145.5615971,145.5615971 0 0 0 925.227890,612.203465 A18,18 0 0 1 947.815008,604.839506 Z" fill="#63768A">
-      <title>General how-to</title>
-    </path>
-    <path id="section-3-5" inkscape:label="Full dialogues" d="M789.693816,699.896815 L785.569321,792.598688 A18,18 0 0 1 765.306832,809.653603 A273.8599937,273.8599937 0 0 1 540.846856,626.537811 A18,18 0 0 1 553.485404,603.263239 L643.470669,580.607097 A18,18 0 0 1 664.607930,591.452465 A145.5615971,145.5615971 0 0 0 774.824751,681.368007 A18,18 0 0 1 789.693816,699.896815 Z" fill="#536B89">
-      <title>Full dialogues</title>
-    </path>
-    <path id="section-3-3" inkscape:label="Skin" d="M641.956900,574.594734 L551.971635,597.250877 A18,18 0 0 1 529.818604,582.735994 A273.8599937,273.8599937 0 0 1 539.960725,452.099642 A18,18 0 0 1 564.088566,441.177834 L649.498776,477.451030 A18,18 0 0 1 659.799583,498.858954 A145.5615971,145.5615971 0 0 0 655.438424,555.033182 A18,18 0 0 1 641.956900,574.594734 Z" fill="#9656B9">
-      <title>Skin</title>
-    </path>
-  </g>
-  <g id="memory-slices" inkscape:groupmode="layer" inkscape:label="Memory · sections" transform="translate(800,546) scale(1.03056) translate(-800,-538)">
-    <path id="section-4-0" inkscape:label="Eyes" d="M534.311939,407.661978 L498.393174,390.423770 A13.5,13.5 0 0 1 492.356115,371.837282 A349.6495518,349.6495518 0 0 1 1039.231157,283.003407 A13.5,13.5 0 0 1 1039.387611,302.545136 L1010.771996,330.266248 A13.5,13.5 0 0 1 992.205457,330.474487 A282.8599937,282.8599937 0 0 0 551.989770,401.982715 A13.5,13.5 0 0 1 534.311939,407.661978 Z" fill="#C5D6FF">
-      <title>Eyes</title>
-    </path>
-    <path id="section-4-1" inkscape:label="Tropical eyes" d="M1014.320534,333.929290 L1042.936149,306.208178 A13.5,13.5 0 0 1 1062.463060,306.984954 A349.6495518,349.6495518 0 0 1 1107.643885,371.837282 A13.5,13.5 0 0 1 1101.606826,390.423770 L1065.688061,407.661978 A13.5,13.5 0 0 1 1048.010230,401.982715 A282.8599937,282.8599937 0 0 0 1013.522957,352.479859 A13.5,13.5 0 0 1 1014.320534,333.929290 Z" fill="url(#blue)">
-      <title>Tropical eyes</title>
-    </path>
-    <path id="section-4-2" inkscape:label="ENT" d="M1067.894698,412.259885 L1103.813463,395.021678 A13.5,13.5 0 0 1 1122.090505,401.939293 A349.6495518,349.6495518 0 0 1 1080.565425,746.657258 A13.5,13.5 0 0 1 1061.168460,749.036624 L1030.370871,723.761696 A13.5,13.5 0 0 1 1028.051036,705.339479 A282.8599937,282.8599937 0 0 0 1061.266390,429.604200 A13.5,13.5 0 0 1 1067.894698,412.259885 Z" fill="#C1F3D0">
-      <title>ENT</title>
-    </path>
-    <path id="section-4-3" inkscape:label="Tropical ENT &amp; neck" d="M1027.135465,727.704050 L1057.933054,752.978978 A13.5,13.5 0 0 1 1059.383567,772.467427 A349.6495518,349.6495518 0 0 1 1030.064138,801.296984 A13.5,13.5 0 0 1 1010.602892,799.518342 L985.850419,768.299300 A13.5,13.5 0 0 1 987.481001,749.803329 A282.8599937,282.8599937 0 0 0 1008.614648,729.022786 A13.5,13.5 0 0 1 1027.135465,727.704050 Z" fill="url(#green)">
-      <title>Tropical ENT &amp; neck</title>
-    </path>
-    <path id="section-4-6" inkscape:label="Urgent signs" d="M981.854117,771.467827 L1006.606589,802.686869 A13.5,13.5 0 0 1 1003.900767,822.040994 A349.6495518,349.6495518 0 0 1 862.026638,882.103916 A13.5,13.5 0 0 1 846.246708,870.575801 L841.059200,831.073861 A13.5,13.5 0 0 1 851.964191,816.045857 A282.8599937,282.8599937 0 0 0 963.473597,768.837950 A13.5,13.5 0 0 1 981.854117,771.467827 Z" fill="#C6D4E4">
-      <title>Urgent signs</title>
-    </path>
-    <path id="section-4-7" inkscape:label="General guidance" d="M836.002616,831.737906 L841.190124,871.239846 A13.5,13.5 0 0 1 828.921719,886.451350 A349.6495518,349.6495518 0 0 1 798.008147,887.643878 A13.5,13.5 0 0 1 784.604340,873.422711 L786.733291,833.638530 A13.5,13.5 0 0 1 800.204255,820.859920 A282.8599937,282.8599937 0 0 0 821.587250,820.035045 A13.5,13.5 0 0 1 836.002616,831.737906 Z" fill="#E4EBF3">
-      <title>General guidance</title>
-    </path>
-    <path id="section-4-5" inkscape:label="Tropical skin" d="M781.640578,833.366006 L779.511627,873.150187 A13.5,13.5 0 0 1 764.666693,885.859694 A349.6495518,349.6495518 0 0 1 668.544816,861.997444 A13.5,13.5 0 0 1 661.367348,843.820877 L678.091748,807.660016 A13.5,13.5 0 0 1 695.339808,800.785122 A282.8599937,282.8599937 0 0 0 769.610270,819.222759 A13.5,13.5 0 0 1 781.640578,833.366006 Z" fill="url(#violet)">
-      <title>Tropical skin</title>
-    </path>
-    <path id="section-4-4" inkscape:label="Skin" d="M673.462851,805.519150 L656.738450,841.680012 A13.5,13.5 0 0 1 638.239914,847.981425 A349.6495518,349.6495518 0 0 1 477.909495,401.939293 A13.5,13.5 0 0 1 496.186537,395.021678 L532.105302,412.259885 A13.5,13.5 0 0 1 538.733610,429.604200 A282.8599937,282.8599937 0 0 0 667.532151,787.924079 A13.5,13.5 0 0 1 673.462851,805.519150 Z" fill="#E9D4FC">
-      <title>Skin</title>
-    </path>
-  </g>
-  <g id="outlines" inkscape:groupmode="layer" inkscape:label="Ring outlines" transform="translate(800,546) scale(1.03056) translate(-800,-538)">
-    <circle cx="800" cy="538" r="141.1615971" fill="none" stroke="white" stroke-width="1.0" />
-    <circle cx="800" cy="538" r="141.1615971" fill="none" stroke="none" />
-    <circle cx="800" cy="538" r="278.3599937" fill="none" stroke="white" stroke-width="9" />
-    <circle cx="800" cy="538" r="352.4495518" fill="none" stroke="white" stroke-width="4.6" />
-    <circle cx="800" cy="538" r="360.0000000" fill="none" stroke="#A41936" stroke-width="1.0" />
+  <g id="rings" transform="translate(800,546) scale(0.918) translate(-800,-538)">
+<circle cx="800" cy="538" r="443" fill="url(#model-wash)" />
+<text style="font-family:Quicksand,sans-serif;font-size:21px;font-weight:700;letter-spacing:.35px;fill:#394B5D;text-anchor:middle"><textPath xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#llm-track" startOffset="50%">Language model (LLM)</textPath></text>
+<circle cx="800" cy="538" r="340" fill="white" />
+<g id="agent-body" transform="translate(800,538) scale(0.9) translate(-800,-538)">
+<circle cx="800" cy="538" r="360.0000000" fill="#fff" />
+<circle cx="800" cy="538" r="159.0783138" fill="#D34610" id="logic"/>
+<circle cx="800" cy="538" r="133.3658110" fill="#FF0000" id="security"/>
+<circle cx="800" cy="538" r="133.3658110" fill="none" stroke="white" stroke-width="2.5" opacity="1"/>
+<circle cx="800" cy="538" r="111.3872799" fill="black" id="kernel"/>
+<path d="M673.49458,495.77656 L649.10474,487.63602" stroke="white" stroke-width="1.8" stroke-opacity=".82" />
+<path d="M926.50542,495.77656 L950.89526,487.63602" stroke="white" stroke-width="1.8" stroke-opacity=".82" />
+<path d="M931.22063,561.82407 L956.51955,566.41728" stroke="white" stroke-width="1.8" stroke-opacity=".82" />
+<path d="M796.95866,671.33113 L796.37230,697.03694" stroke="white" stroke-width="1.8" stroke-opacity=".82" />
+<path d="M713.95093,639.89208 L697.36094,659.53655" stroke="white" stroke-width="1.8" stroke-opacity=".82" />
+<path id="section-3-0" d="M635.30616,464.68754 L557.73888,431.74520 A18,18 0 0 1 548.81928,406.84608 A283.3603819719838,283.3603819719838 0 0 1 955.34480,301.01667 A18,18 0 0 1 959.69844,327.10443 L908.04030,393.68759 A18,18 0 0 1 884.51320,398.06188 A163.47831379321272,163.47831379321272 0 0 0 657.97973,457.03457 A18,18 0 0 1 635.30616,464.68754 Z" fill="#4C70CA"/>
+<path id="section-3-1" d="M912.93887,397.48812 L964.59701,330.90496 A18,18 0 0 1 990.94835,328.63946 A283.3603819719838,283.3603819719838 0 0 1 1051.18072,406.84608 A18,18 0 0 1 1042.26112,431.74520 L964.69384,464.68754 A18,18 0 0 1 942.02027,457.03457 A163.47831379321272,163.47831379321272 0 0 0 914.54806,421.36424 A18,18 0 0 1 912.93887,397.48812 Z" fill="#3F5DA6"/>
+<path id="section-3-2" d="M967.11744,470.39423 L1044.68471,437.45188 A18,18 0 0 1 1068.79575,448.32308 A283.3603819719838,283.3603819719838 0 0 1 1068.43976,628.73699 A18,18 0 0 1 1044.28600,639.51296 L966.84934,606.26476 A18,18 0 0 1 956.69751,584.59452 A163.47831379321272,163.47831379321272 0 0 0 956.88017,492.02423 A18,18 0 0 1 967.11744,470.39423 Z" fill="#2A845B"/>
+<path id="section-3-3" d="M624.45063,579.00240 L542.72841,599.57810 A18,18 0 0 1 520.58417,585.11581 A283.3603819719838,283.3603819719838 0 0 1 531.20425,448.32308 A18,18 0 0 1 555.31529,437.45188 L632.88256,470.39423 A18,18 0 0 1 643.11983,492.02423 A163.47831379321272,163.47831379321272 0 0 0 637.90365,559.21162 A18,18 0 0 1 624.45063,579.00240 Z" fill="#9656B9"/>
+<path id="section-3-4" d="M964.40324,611.96183 L1041.83991,645.21003 A18,18 0 0 1 1050.66118,670.14415 A283.3603819719838,283.3603819719838 0 0 1 809.95406,821.18549 A18,18 0 0 1 791.33953,802.39654 L795.08528,718.20717 A18,18 0 0 1 811.77139,701.05396 A163.47831379321272,163.47831379321272 0 0 0 941.69965,619.52526 A18,18 0 0 1 964.40324,611.96183 Z" fill="#63768A"/>
+<path fill="#9CAFC4" d="M790.35823,702.96193 L785.18879,819.15006 A1.8,1.8 0 0 1 783.28438,820.86692 A283.3603819719838,283.3603819719838 0 0 1 780.43648,820.68423 A1.8,1.8 0 0 1 778.76705,818.73812 L788.48542,702.84179 A1.8,1.8 0 0 1 790.38499,701.19531 A163.47831379321272,163.47831379321272 0 0 0 788.68460,701.08624 A1.8,1.8 0 0 1 790.35823,702.96193 Z"/><path id="section-3-5" d="M781.92375,716.46924 L774.71703,802.41298 A17.00000,17.00000 0 0 1 755.08164,817.77749 A283.3603819719838,283.3603819719838 0 0 1 531.21953,627.72270 A17.00000,17.00000 0 0 1 543.19416,605.85434 L626.82938,584.79699 A17.00000,17.00000 0 0 1 646.90073,595.32166 A163.47831379321272,163.47831379321272 0 0 0 768.28159,698.37176 A17.00000,17.00000 0 0 1 781.92375,716.46924 Z" fill="#536B89"/>
+<path id="section-4-0" d="M527.88157,404.57593 L489.22569,386.02413 A11.00000,11.00000 0 0 1 484.26192,370.96316 A357.2,357.2 0 0 1 1115.73808,370.96316 A11.00000,11.00000 0 0 1 1110.77431,386.02413 L1072.11843,404.57593 A11.00000,11.00000 0 0 1 1057.66444,399.85650 A292.3603819719838,292.3603819719838 0 0 0 542.33556,399.85650 A11.00000,11.00000 0 0 1 527.88157,404.57593 Z" fill="#C5D6FF"/>
+<path id="section-4-1" d="M1009.79891,334.75918 L1056.73611,289.28918" fill="none" stroke="#FFFFFF" stroke-width="2.8"/>
+<path id="section-4-2" d="M1074.32504,409.17378 L1112.98091,390.62196 A11.00000,11.00000 0 0 1 1127.83607,396.17139 A357.2,357.2 0 0 1 1032.70609,808.99763 A11.00000,11.00000 0 0 1 1016.92041,807.48632 L990.28173,773.88829 A11.00000,11.00000 0 0 1 991.68895,758.74859 A292.3603819719838,292.3603819719838 0 0 0 1068.96471,423.40254 A11.00000,11.00000 0 0 1 1074.32504,409.17378 Z" fill="#B9E9CB"/>
+<path id="section-4-3" d="M1025.79632,723.30632 L1076.31255,764.76393" fill="none" stroke="#FFFFFF" stroke-width="2.8"/>
+<path id="section-4-4" d="M781.25946,840.48837 L778.96827,883.30422 A11.00000,11.00000 0 0 1 766.96673,893.66929 A357.2,357.2 0 0 1 472.16393,396.17139 A11.00000,11.00000 0 0 1 487.01909,390.62196 L525.67496,409.17378 A11.00000,11.00000 0 0 1 531.03529,423.40254 A292.3603819719838,292.3603819719838 0 0 0 771.35301,828.95351 A11.00000,11.00000 0 0 1 781.25946,840.48837 Z" fill="#E9D4FC"/>
+<path id="section-4-5" d="M677.38296,803.11784 L649.95049,862.43127" fill="none" stroke="#FFFFFF" stroke-width="2.8"/>
+<path id="section-4-6" d="M986.28538,777.05686 L1012.92405,810.65489 A11.00000,11.00000 0 0 1 1010.79605,826.36932 A357.2,357.2 0 0 1 860.33516,890.06748 A11.00000,11.00000 0 0 1 847.57077,880.65779 L841.98795,838.14569 A11.00000,11.00000 0 0 1 850.97634,825.88193 A292.3603819719838,292.3603819719838 0 0 0 971.22364,774.97480 A11.00000,11.00000 0 0 1 986.28538,777.05686 Z" fill="#C6D4E4"/>
+<path id="section-4-7" d="M836.93128,838.80974 L842.51409,881.32185 A11.00000,11.00000 0 0 1 832.61202,893.70816 A357.2,357.2 0 0 1 794.88775,895.16341 A11.00000,11.00000 0 0 1 784.06090,883.57674 L786.35209,840.76089 A11.00000,11.00000 0 0 1 797.43296,830.34911 A292.3603819719838,292.3603819719838 0 0 0 825.08124,829.28255 A11.00000,11.00000 0 0 1 836.93128,838.80974 Z" fill="#E4EBF3"/>
+<text id="logic-number-1" x="799.9999999999176" y="397.18794" style="font-family:Quicksand,sans-serif;font-size:17px;font-weight:700;letter-spacing:-.25px;text-anchor:middle;fill:#FFFFFF">1</text>
+<text id="logic-number-2" x="945.8508558345374" y="532.99754" style="font-family:Quicksand,sans-serif;font-size:17px;font-weight:700;letter-spacing:-.25px;text-anchor:middle;fill:#FFFFFF">2</text>
+<text id="logic-number-3" x="892.4194995373972" y="656.72164" style="font-family:Quicksand,sans-serif;font-size:17px;font-weight:700;letter-spacing:-.25px;text-anchor:middle;fill:#FFFFFF">3</text>
+<text id="logic-number-4" x="748.2089105672098" y="680.15273" style="font-family:Quicksand,sans-serif;font-size:17px;font-weight:700;letter-spacing:-.25px;text-anchor:middle;fill:#FFFFFF">4</text>
+<text id="logic-number-5" x="659.2198247865897" y="582.93004" style="font-family:Quicksand,sans-serif;font-size:17px;font-weight:700;letter-spacing:-.25px;text-anchor:middle;fill:#FFFFFF">5</text>
+</g>
   </g>
   <g id="sequence" inkscape:groupmode="layer" inkscape:label="Five steps of a consultation" transform="translate(0,40)">
     <path d="M56,938 L1544,938" stroke="#C9D6DE" stroke-width="1.6" fill="none" />
-    <text x="56" y="987" style="font-family:Quicksand,sans-serif;font-size:25px;font-weight:700;letter-spacing:-0.4px;text-anchor:start;fill:#142D43">Consultation</text>
-    <circle cx="274" cy="979" r="17" fill="#D52A1C" />
+    <text x="56" y="987" style="font-family:Quicksand,sans-serif;font-size:25px;font-weight:700;letter-spacing:-0.4px;text-anchor:start;fill:#142D43">Dialogue</text>
+    <circle cx="274" cy="979" r="17" fill="#D34610" />
     <text x="274" y="986" style="font-family:Quicksand,sans-serif;font-size:19px;font-weight:700;letter-spacing:0px;text-anchor:middle;fill:#ffffff">1</text>
     <text x="302" y="987" style="font-family:Quicksand,sans-serif;font-size:22px;font-weight:650;letter-spacing:-0.45px;text-anchor:start;fill:#142D43">Core details</text>
-    <circle cx="522" cy="979" r="17" fill="#D52A1C" />
+    <circle cx="522" cy="979" r="17" fill="#D34610" />
     <text x="522" y="986" style="font-family:Quicksand,sans-serif;font-size:19px;font-weight:700;letter-spacing:0px;text-anchor:middle;fill:#ffffff">2</text>
     <text x="550" y="987" style="font-family:Quicksand,sans-serif;font-size:22px;font-weight:650;letter-spacing:-0.45px;text-anchor:start;fill:#142D43">Questions</text>
-    <circle cx="742" cy="979" r="17" fill="#D52A1C" />
+    <circle cx="742" cy="979" r="17" fill="#D34610" />
     <text x="742" y="986" style="font-family:Quicksand,sans-serif;font-size:19px;font-weight:700;letter-spacing:0px;text-anchor:middle;fill:#ffffff">3</text>
     <text x="770" y="987" style="font-family:Quicksand,sans-serif;font-size:22px;font-weight:650;letter-spacing:-0.45px;text-anchor:start;fill:#142D43">Differential diagnosis</text>
-    <circle cx="1081" cy="979" r="17" fill="#D52A1C" />
+    <circle cx="1081" cy="979" r="17" fill="#D34610" />
     <text x="1081" y="986" style="font-family:Quicksand,sans-serif;font-size:19px;font-weight:700;letter-spacing:0px;text-anchor:middle;fill:#ffffff">4</text>
     <text x="1109" y="987" style="font-family:Quicksand,sans-serif;font-size:22px;font-weight:650;letter-spacing:-0.45px;text-anchor:start;fill:#142D43">Reflection</text>
-    <circle cx="1294" cy="979" r="17" fill="#D52A1C" />
+    <circle cx="1294" cy="979" r="17" fill="#D34610" />
     <text x="1294" y="986" style="font-family:Quicksand,sans-serif;font-size:19px;font-weight:700;letter-spacing:0px;text-anchor:middle;fill:#ffffff">5</text>
     <text x="1322" y="987" style="font-family:Quicksand,sans-serif;font-size:22px;font-weight:650;letter-spacing:-0.45px;text-anchor:start;fill:#142D43">Diagnosis &amp; plan</text>
     <path d="M56,1020 L1544,1020" stroke="#C9D6DE" stroke-width="1.6" fill="none" />
   </g>
-  <g id="names" inkscape:groupmode="layer" inkscape:label="Ring and speciality names" transform="translate(800,546) scale(0.912) translate(-800,-546)">
-    <text x="800" y="198" style="font-family:Quicksand,sans-serif;font-size:22px;font-weight:700;letter-spacing:-0.45px;text-anchor:middle;fill:#142D43">Eyes</text>
-    <text x="800" y="317" style="font-family:Quicksand,sans-serif;font-size:25px;font-weight:700;letter-spacing:-0.45px;text-anchor:middle;fill:#FFFFFF">Eyes</text>
-    <text x="990" y="414.92" style="font-family:Quicksand,sans-serif;font-size:24px;font-weight:700;letter-spacing:-0.45px;text-anchor:middle;fill:#FFFFFF">Post-op</text>
-    <text x="565" y="526.25" style="font-family:Quicksand,sans-serif;font-size:25px;font-weight:700;letter-spacing:-0.45px;text-anchor:middle;fill:#FFFFFF">Skin</text>
-    <text x="445" y="525.92" style="font-family:Quicksand,sans-serif;font-size:24px;font-weight:700;letter-spacing:-0.45px;text-anchor:middle;fill:#142D43">Skin</text>
-    <text x="1035" y="526.25" style="font-family:Quicksand,sans-serif;font-size:25px;font-weight:700;letter-spacing:-0.45px;text-anchor:middle;fill:#FFFFFF">ENT</text>
-    <text x="1155" y="525.92" style="font-family:Quicksand,sans-serif;font-size:24px;font-weight:700;letter-spacing:-0.45px;text-anchor:middle;fill:#142D43">ENT</text>
-    <text x="667" y="738.63" style="font-family:Quicksand,sans-serif;font-size:23px;font-weight:700;letter-spacing:-0.45px;text-anchor:middle;fill:#FFFFFF">Full</text>
-    <text x="667" y="762.55" style="font-family:Quicksand,sans-serif;font-size:23px;font-weight:700;letter-spacing:-0.45px;text-anchor:middle;fill:#FFFFFF">dialogues</text>
-    <text x="933" y="750.59" style="font-family:Quicksand,sans-serif;font-size:23px;font-weight:700;letter-spacing:-0.45px;text-anchor:middle;fill:#FFFFFF">General</text>
-    <text x="939" y="882.6" style="font-family:Quicksand,sans-serif;font-size:20px;font-weight:700;letter-spacing:-0.45px;text-anchor:middle;fill:#142D43">Urgency</text>
-    <text id="memory-guidance" x="814" y="908.25" style="font-family:Quicksand,sans-serif;font-size:14.5px;font-weight:700;letter-spacing:-0.45px;text-anchor:middle;fill:#142D43" transform="rotate(-90 814 903.2)">Guidance</text>
+  <g id="names" inkscape:groupmode="layer" inkscape:label="Ring and speciality names" transform="translate(800,546) scale(0.7311504424778762) translate(-800,-546)">
+    <text id="word-0" x="800" y="188.05000" style="font-family:Quicksand,sans-serif;font-size:25px;font-weight:700;letter-spacing:-0.45px;text-anchor:middle;fill:#142D43">Eyes</text>
+    <text id="word-1" x="800" y="302" style="font-family:Quicksand,sans-serif;font-size:25px;font-weight:700;letter-spacing:-0.45px;text-anchor:middle;fill:#FFFFFF">Eyes</text>
+    <text id="word-2" x="1002" y="404.92" style="font-family:Quicksand,sans-serif;font-size:24px;font-weight:700;letter-spacing:-0.45px;text-anchor:middle;fill:#FFFFFF">Post-op</text>
+    <text id="word-3" x="550" y="526.25" style="font-family:Quicksand,sans-serif;font-size:25px;font-weight:700;letter-spacing:-0.45px;text-anchor:middle;fill:#FFFFFF">Skin</text>
+    <text id="word-4" x="436" y="526.44500" style="font-family:Quicksand,sans-serif;font-size:25.5px;font-weight:700;letter-spacing:-0.45px;text-anchor:middle;fill:#142D43">Skin</text>
+    <text id="word-5" x="1050" y="526.25" style="font-family:Quicksand,sans-serif;font-size:25px;font-weight:700;letter-spacing:-0.45px;text-anchor:middle;fill:#FFFFFF">ENT</text>
+    <text id="word-6" x="1164" y="526.44500" style="font-family:Quicksand,sans-serif;font-size:25.5px;font-weight:700;letter-spacing:-0.45px;text-anchor:middle;fill:#142D43">ENT</text>
+    <text id="word-7" x="657" y="750.63" style="font-family:Quicksand,sans-serif;font-size:23px;font-weight:700;letter-spacing:-0.45px;text-anchor:middle;fill:#FFFFFF">Full</text>
+    <text id="word-8" x="657" y="774.55" style="font-family:Quicksand,sans-serif;font-size:23px;font-weight:700;letter-spacing:-0.45px;text-anchor:middle;fill:#FFFFFF">dialogues</text>
+    <text id="word-9" x="933" y="762.59" style="font-family:Quicksand,sans-serif;font-size:23px;font-weight:700;letter-spacing:-0.45px;text-anchor:middle;fill:#FFFFFF">General</text>
+    <text id="word-10" x="943" y="894.30000" style="font-family:Quicksand,sans-serif;font-size:22px;font-weight:700;letter-spacing:-0.45px;text-anchor:middle;fill:#142D43">Urgency</text>
+    <text id="memory-guidance" x="814" y="920.18" style="font-family:Quicksand,sans-serif;font-size:19.8px;font-weight:700;letter-spacing:-0.45px;text-anchor:middle;fill:#142D43">Guide</text>
   </g>
   <g id="pointers" inkscape:groupmode="layer" inkscape:label="Section pointers">
-    <path d="M56,256 L410,256 L744.36800,504.96000" stroke="white" fill="none" stroke-width="4.8" stroke-linejoin="round" />
-    <path d="M56,256 L410,256 L744.36800,504.96000" stroke="#142D43" fill="none" stroke-width="1.7" stroke-linejoin="round" />
-    <circle cx="744.36800" cy="504.96000" r="7" fill="white" />
-    <circle cx="744.36800" cy="504.96000" r="4.6" fill="#142D43" />
-    <path d="M56,546 L697.40000,546.00000" stroke="white" fill="none" stroke-width="4.8" stroke-linejoin="round" />
-    <path d="M56,546 L697.40000,546.00000" stroke="#142D43" fill="none" stroke-width="1.7" stroke-linejoin="round" />
-    <circle cx="697.40000" cy="546.00000" r="7" fill="white" />
-    <circle cx="697.40000" cy="546.00000" r="4.6" fill="#142D43" />
-    <path d="M56,836 L410,836 L695.57600,623.52000" stroke="white" fill="none" stroke-width="4.8" stroke-linejoin="round" />
-    <path d="M56,836 L410,836 L695.57600,623.52000" stroke="#142D43" fill="none" stroke-width="1.7" stroke-linejoin="round" />
-    <circle cx="695.57600" cy="623.52000" r="7" fill="white" />
-    <circle cx="695.57600" cy="623.52000" r="4.6" fill="#142D43" />
-    <path d="M1544,256 L947.76414,256.00000" stroke="white" fill="none" stroke-width="4.8" stroke-linejoin="round" />
-    <path d="M1544,256 L947.76414,256.00000" stroke="#142D43" fill="none" stroke-width="1.7" stroke-linejoin="round" />
-    <circle cx="947.76414" cy="256.00000" r="7" fill="white" />
-    <circle cx="947.76414" cy="256.00000" r="4.6" fill="#142D43" />
-    <path d="M1544,546 L1014.32000,546.00000" stroke="white" fill="none" stroke-width="4.8" stroke-linejoin="round" />
-    <path d="M1544,546 L1014.32000,546.00000" stroke="#142D43" fill="none" stroke-width="1.7" stroke-linejoin="round" />
-    <circle cx="1014.32000" cy="546.00000" r="7" fill="white" />
-    <circle cx="1014.32000" cy="546.00000" r="4.6" fill="#142D43" />
-    <path d="M1544,836 L1025.10106,836.00000" stroke="white" fill="none" stroke-width="4.8" stroke-linejoin="round" />
-    <path d="M1544,836 L1025.10106,836.00000" stroke="#142D43" fill="none" stroke-width="1.7" stroke-linejoin="round" />
-    <circle cx="1025.10106" cy="836.00000" r="7" fill="white" />
-    <circle cx="1025.10106" cy="836.00000" r="4.6" fill="#142D43" />
+    <path d="M56,317 L449,317 L733.4,504.6" stroke="white" fill="none" stroke-width="4.8" stroke-linejoin="round" />
+    <path d="M56,317 L449,317 L733.4,504.6" stroke="#142D43" fill="none" stroke-width="1.7" stroke-linejoin="round" />
+    <circle cx="714.462" cy="492.108" r="7" fill="white" />
+    <circle cx="714.462" cy="492.108" r="4.6" fill="#142D43" />
+    <circle cx="733.4" cy="504.6" r="7" fill="white" />
+    <circle cx="733.4" cy="504.6" r="4.6" fill="#142D43" />
+    <path d="M56,737 L498,737 L694.7,598.2" stroke="white" fill="none" stroke-width="4.8" stroke-linejoin="round" />
+    <path d="M56,737 L498,737 L694.7,598.2" stroke="#142D43" fill="none" stroke-width="1.7" stroke-linejoin="round" />
+    <circle cx="694.7" cy="598.2" r="7" fill="white" />
+    <circle cx="694.7" cy="598.2" r="4.6" fill="#142D43" />
+    <path d="M1544,494 L997,494" stroke="white" fill="none" stroke-width="4.8" stroke-linejoin="round" />
+    <path d="M1544,494 L997,494" stroke="#142D43" fill="none" stroke-width="1.7" stroke-linejoin="round" />
+    <circle cx="1063" cy="494" r="7" fill="white" />
+    <circle cx="1063" cy="494" r="4.6" fill="#142D43" />
+    <circle cx="997" cy="494" r="7" fill="white" />
+    <circle cx="997" cy="494" r="4.6" fill="#142D43" />
   </g>
-  <g id="explanations" inkscape:groupmode="layer" inkscape:label="Six sections">
-    <text x="56" y="238" style="font-family:Quicksand,sans-serif;font-size:29px;font-weight:700;letter-spacing:-0.7px;text-anchor:start;fill:#142D43">Core</text>
-    <text x="354" y="238" style="font-family:Quicksand,sans-serif;font-size:26px;font-weight:700;letter-spacing:-0.6px;text-anchor:end;fill:#41596B">6%</text>
-    <text x="56" y="290" style="font-family:Quicksand,sans-serif;font-size:18.7px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#142D43">Sets Alan’s identity, reply limits</text>
-    <text x="56" y="315" style="font-family:Quicksand,sans-serif;font-size:18.7px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#142D43">and response to emergencies.</text>
-    <text x="56" y="528" style="font-family:Quicksand,sans-serif;font-size:29px;font-weight:700;letter-spacing:-0.7px;text-anchor:start;fill:#142D43">Role</text>
-    <text x="354" y="528" style="font-family:Quicksand,sans-serif;font-size:26px;font-weight:700;letter-spacing:-0.6px;text-anchor:end;fill:#41596B">4%</text>
-    <text x="56" y="580" style="font-family:Quicksand,sans-serif;font-size:18.7px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#142D43">Defines who Alan helps, how he</text>
-    <text x="56" y="605" style="font-family:Quicksand,sans-serif;font-size:18.7px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#142D43">speaks and which tools a health</text>
-    <text x="56" y="630" style="font-family:Quicksand,sans-serif;font-size:18.7px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#142D43">worker can use.</text>
-    <text x="56" y="818" style="font-family:Quicksand,sans-serif;font-size:29px;font-weight:700;letter-spacing:-0.7px;text-anchor:start;fill:#142D43">Logic</text>
-    <text x="354" y="818" style="font-family:Quicksand,sans-serif;font-size:26px;font-weight:700;letter-spacing:-0.6px;text-anchor:end;fill:#41596B">6%</text>
-    <text x="56" y="870" style="font-family:Quicksand,sans-serif;font-size:18.7px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#142D43">Guides the consultation through</text>
-    <text x="56" y="895" style="font-family:Quicksand,sans-serif;font-size:18.7px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#142D43">five steps. Urgent action can</text>
-    <text x="56" y="920" style="font-family:Quicksand,sans-serif;font-size:18.7px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#142D43">interrupt the sequence.</text>
-    <text x="1246" y="238" style="font-family:Quicksand,sans-serif;font-size:29px;font-weight:700;letter-spacing:-0.7px;text-anchor:start;fill:#142D43">Memory</text>
-    <text x="1544" y="238" style="font-family:Quicksand,sans-serif;font-size:26px;font-weight:700;letter-spacing:-0.6px;text-anchor:end;fill:#41596B">36%</text>
-    <text x="1246" y="290" style="font-family:Quicksand,sans-serif;font-size:18.7px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#142D43">Clinical notes help Alan recall</text>
-    <text x="1246" y="315" style="font-family:Quicksand,sans-serif;font-size:18.7px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#142D43">key signs, treatment options</text>
-    <text x="1246" y="340" style="font-family:Quicksand,sans-serif;font-size:18.7px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#142D43">and when to refer.</text>
-    <text x="1246" y="528" style="font-family:Quicksand,sans-serif;font-size:29px;font-weight:700;letter-spacing:-0.7px;text-anchor:start;fill:#142D43">Examples</text>
-    <text x="1544" y="528" style="font-family:Quicksand,sans-serif;font-size:26px;font-weight:700;letter-spacing:-0.6px;text-anchor:end;fill:#41596B">44%</text>
-    <text x="1246" y="580" style="font-family:Quicksand,sans-serif;font-size:18.7px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#142D43">Worked conversations and short</text>
-    <text x="1246" y="605" style="font-family:Quicksand,sans-serif;font-size:18.7px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#142D43">exchanges show what to ask</text>
-    <text x="1246" y="630" style="font-family:Quicksand,sans-serif;font-size:18.7px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#142D43">and how to phrase it.</text>
-    <text x="1246" y="818" style="font-family:Quicksand,sans-serif;font-size:29px;font-weight:700;letter-spacing:-0.7px;text-anchor:start;fill:#142D43">Security</text>
-    <text x="1544" y="818" style="font-family:Quicksand,sans-serif;font-size:26px;font-weight:700;letter-spacing:-0.6px;text-anchor:end;fill:#41596B">4%</text>
-    <text x="1246" y="870" style="font-family:Quicksand,sans-serif;font-size:18.7px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#142D43">Keeps Alan in character and</text>
-    <text x="1246" y="895" style="font-family:Quicksand,sans-serif;font-size:18.7px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#142D43">redirects requests outside</text>
-    <text x="1246" y="920" style="font-family:Quicksand,sans-serif;font-size:18.7px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#142D43">his remit.</text>
+  <g id="explanations" inkscape:groupmode="layer" inkscape:label="Three parts">
+    <text id="title-kernel" x="56" y="298" style="font-family:Quicksand,sans-serif;font-size:28px;font-weight:700;letter-spacing:-0.75px;text-anchor:start;fill:#142D43">Kernel</text>
+    <text id="share-kernel" x="431" y="298" style="font-family:Quicksand,sans-serif;font-size:25px;font-weight:700;letter-spacing:-0.6px;text-anchor:end;fill:#41596B">14%</text>
+    <text id="copy-kernel0" x="56" y="352" style="font-family:Quicksand,sans-serif;font-size:18.7px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#142D43">Defines Alan’s character, purpose</text>
+    <text id="copy-kernel1" x="56" y="378" style="font-family:Quicksand,sans-serif;font-size:18.7px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#142D43">and behaviour. The red rim protects</text>
+    <text id="copy-kernel2" x="56" y="404" style="font-family:Quicksand,sans-serif;font-size:18.7px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#142D43">his private instructions and keeps</text>
+    <text id="copy-kernel3" x="56" y="430" style="font-family:Quicksand,sans-serif;font-size:18.7px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#142D43">him within his remit.</text>
+    <text id="title-logic" x="56" y="718" style="font-family:Quicksand,sans-serif;font-size:28px;font-weight:700;letter-spacing:-0.75px;text-anchor:start;fill:#142D43">Logic</text>
+    <text id="share-logic" x="431" y="718" style="font-family:Quicksand,sans-serif;font-size:25px;font-weight:700;letter-spacing:-0.6px;text-anchor:end;fill:#41596B">6%</text>
+    <text id="copy-logic0" x="56" y="772" style="font-family:Quicksand,sans-serif;font-size:18.7px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#142D43">Guides Alan through the five steps</text>
+    <text id="copy-logic1" x="56" y="798" style="font-family:Quicksand,sans-serif;font-size:18.7px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#142D43">of a consultation. In an emergency,</text>
+    <text id="copy-logic2" x="56" y="824" style="font-family:Quicksand,sans-serif;font-size:18.7px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#142D43">immediate action takes priority.</text>
+    <text id="title-crystallised" x="1169" y="475" style="font-family:Quicksand,sans-serif;font-size:28px;font-weight:700;letter-spacing:-0.75px;text-anchor:start;fill:#142D43">Crystallised intelligence</text>
+    <text id="share-crystallised" x="1544" y="475" style="font-family:Quicksand,sans-serif;font-size:25px;font-weight:700;letter-spacing:-0.6px;text-anchor:end;fill:#41596B">80%</text>
+    <text id="copy-crystallised0" x="1169" y="529" style="font-family:Quicksand,sans-serif;font-size:18.7px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#142D43"><tspan style="font-weight:700">Examples (44%)</tspan> — the darker ring</text>
+    <text id="copy-crystallised1" x="1169" y="555" style="font-family:Quicksand,sans-serif;font-size:18.7px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#142D43">shows how to question and advise.</text>
+    <text id="copy-crystallised2" x="1169" y="588" style="font-family:Quicksand,sans-serif;font-size:18.7px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#142D43"><tspan style="font-weight:700">Memory (36%)</tspan> — the lighter ring holds</text>
+    <text id="copy-crystallised3" x="1169" y="614" style="font-family:Quicksand,sans-serif;font-size:18.7px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#142D43">clinical knowledge and practical guidance.</text>
   </g>
   <g id="footer" inkscape:groupmode="layer" inkscape:label="Key and source">
-    <text x="56" y="1101" style="font-family:Quicksand,sans-serif;font-size:18px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#41596B">Area reflects token count (o200k_base). Stripes indicate LMIC and tropical sections.</text>
+    <text x="56" y="1101" style="font-family:Quicksand,sans-serif;font-size:18px;font-weight:550;letter-spacing:-0.2px;text-anchor:start;fill:#41596B">Section areas reflect token count. Fine dividers mark tropical medicine and care in low-resource settings. The language model is shown out of scale.</text>
     <text x="1544" y="1101" style="font-family:Quicksand,sans-serif;font-size:17px;font-weight:600;letter-spacing:-0.2px;text-anchor:end;fill:#41596B">28 December 2026</text>
   </g>
 </svg>

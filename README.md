@@ -63,15 +63,17 @@ Which question did Alan miss? Which reply should we keep? In [Alan Lab](lab/READ
 
 ## Inside the agent
 
-**Examples and Memory account for about four fifths of Alan’s 26,887 tokens.** The darker ring shows how Alan phrases questions and advice. The lighter ring holds his clinical notes. Blue marks eyes, green ENT and violet skin. Stripes mark LMIC and tropical sections.
+**Examples and Memory make up 80% of Alan 81’s prompt.** The diagram groups his 500 rules, examples and notes into three parts. Each area reflects its share of the 26,887 tokens in the compiled prompt. The grey surround represents the language model that uses the prompt to write each reply.
 
-[![Inside Alan 81. From the centre out, Core 6%, Role 4%, Logic 6%, Examples 44%, Memory 36% and Security 4%. Five numbered sectors in the red Logic ring correspond to the consultation steps below.](assets/inside-alan-81.png)](assets/inside-alan-81.pdf)
+[![Inside Alan 81. The Kernel occupies 14%, Logic 6% and crystallised intelligence 80%. The five numbered steps run clockwise from core details to diagnosis and plan.](assets/inside-alan-81.png)](assets/inside-alan-81.pdf)
 
 [Print the A4 diagram](assets/inside-alan-81.pdf) · [Edit the drawing in Inkscape](assets/inside-alan-81.svg)
 
-At the centre, **Core** sets Alan’s ground rules and **Role** describes the health worker he helps and the tools they have to hand. The outer **Security** ring keeps him in character and within his remit.
+- **Kernel (14%)** combines Core, Role and Security. The black centre defines who Alan is and how he helps health workers. The red rim marks the rules that keep Alan within his remit and protect his private instructions.
+- **Logic (6%)** guides the dialogue. Read the orange-red ring clockwise from 1 at the top. Larger sectors indicate longer instructions. Immediate action takes priority in an emergency.
+- **Crystallised intelligence (80%)** brings together **Examples (44%)** in the darker ring and **Memory (36%)** in the lighter ring. Examples show how to ask questions and explain a plan. Memory holds clinical notes and practical guidance.
 
-Read the red **Logic** ring clockwise from 1 at the top. Each sector shows the relative length of the instructions for that step. The numbered key below follows a routine consultation from the first questions to a diagnosis and plan. A danger sign can interrupt the sequence.
+Blue marks eyes, green ENT and violet skin. In each of these Memory sections, a fine white line marks off the notes on tropical medicine and care in low-resource settings.
 
 ## Alan Evolution
 

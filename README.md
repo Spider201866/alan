@@ -39,7 +39,7 @@ cd alan
 
 Worked examples and clinical notes make up 80% of the prompt. The language model draws on them to decide what to ask next and how to explain its advice.
 
-[![Inside Alan 81. A muted yellow ring shows the five steps of Logic around the black and red Kernel. The outer rings hold Examples and Memory.](https://raw.githubusercontent.com/Spider201866/alan/257cfef91dd04e5cae19d40f5cdac2b52bcf31b1/assets/inside-alan-81.png)](assets/inside-alan-81.pdf)
+[![Inside Alan 81. A muted yellow ring shows the five steps of Logic around the black and red Kernel. The outer rings hold Examples and Memory.](https://raw.githubusercontent.com/Spider201866/alan/fe576f38d1d6fded6a65ac0d9fb41373976c761c/assets/inside-alan-81.png)](assets/inside-alan-81.pdf)
 
 [Print A4 (PDF)](assets/inside-alan-81.pdf) · [Edit SVG (Inkscape)](assets/inside-alan-81.svg)
 

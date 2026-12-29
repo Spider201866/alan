@@ -39,7 +39,7 @@ cd alan
 
 Worked examples and clinical notes make up 80% of the prompt. The language model draws on them to decide what to ask next and how to explain its advice.
 
-[![Inside Alan 81. Logic surrounds the Kernel, with Examples and Memory in the outer rings. Below, arrows trace the five steps from core details to diagnosis and plan.](https://raw.githubusercontent.com/Spider201866/alan/a006e3f85d3dfff7b0450c4a214670e5132810d5/assets/inside-alan-81.png)](assets/inside-alan-81.pdf)
+[![Inside Alan 81. A muted yellow ring shows the five steps of Logic around the black and red Kernel. The outer rings hold Examples and Memory.](https://raw.githubusercontent.com/Spider201866/alan/257cfef91dd04e5cae19d40f5cdac2b52bcf31b1/assets/inside-alan-81.png)](assets/inside-alan-81.pdf)
 
 [Print A4 (PDF)](assets/inside-alan-81.pdf) · [Edit SVG (Inkscape)](assets/inside-alan-81.svg)
 
@@ -48,11 +48,11 @@ Worked examples and clinical notes make up 80% of the prompt. The language model
 
 The prompt contains 500 rules, examples and notes. The size of each section reflects its share of the 26,887 tokens.
 
-The Kernel (14%) combines Core, Role and Security. It defines the agent’s character, purpose and clinical remit.
+The Kernel (14%) combines Core, Role and Security. It defines Alan’s character, purpose and behaviour across versions. Security keeps the dialogue within his clinical remit.
 
-Logic (6%) guides the consultation through five steps. The first two cover the initial details and follow-up questions. The next two consider possible diagnoses and how well they fit the findings. The final step gives the most likely diagnosis and a plan. In an emergency, immediate action takes priority.
+Logic (6%) teaches clinical reasoning through short exchanges. Five steps guard against a rushed diagnosis. The first two establish the core details through focused questions. The next two consider possible diagnoses and check them against the findings. The final step gives the most likely diagnosis and a plan. Emergencies take priority.
 
-Examples (44%) illustrate how to ask questions and give advice. Memory (36%) includes practical details such as what a health worker can see with the Arclight ophthalmoscope, otoscope and dermatoscope. Together these form the agent’s crystallised intelligence. Fine lines mark the notes on tropical medicine and care in low-resource settings.
+Crystallised intelligence (80%) fills the two outer rings. Examples (44%) show how to apply clinical knowledge through questions, explanations and advice. Memory (36%) draws on practical experience to challenge assumptions about disease, equipment and available resources. Fine dividers mark tropical medicine and care in low-resource settings.
 
 </details>
 
